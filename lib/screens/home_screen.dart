@@ -77,6 +77,8 @@ class _HomeScreenState extends State<HomeScreen> {
     _debouncer.run(() {
       if (!mounted) return;
       context.read<ProductsCubit>().search(value);
+      // Результаты всегда видны сверху, даже если искали внизу экрана.
+      if (_scrollController.hasClients) _scrollController.jumpTo(0);
     });
   }
 

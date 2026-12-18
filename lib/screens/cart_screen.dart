@@ -123,35 +123,38 @@ class _CheckoutBar extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
+    // «Итого» и сумма — строкой, кнопка на всю ширину под ними:
+    // сумма всегда видна, даже с крупным шрифтом.
     return SafeArea(
       child: Padding(
         padding: const EdgeInsets.fromLTRB(16, 8, 16, 12),
-        child: Row(
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            Expanded(
-              child: Column(
-                mainAxisSize: MainAxisSize.min,
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Text('Итого', style: theme.textTheme.labelMedium),
-                  Text(
+            Row(
+              children: [
+                Text('Итого', style: theme.textTheme.titleMedium),
+                const SizedBox(width: 12),
+                Expanded(
+                  child: Text(
                     formatPrice(total),
-                    maxLines: 1,
-                    overflow: TextOverflow.ellipsis,
+                    textAlign: TextAlign.end,
                     style: theme.textTheme.titleLarge?.copyWith(
                       fontWeight: FontWeight.w800,
                     ),
                   ),
-                ],
-              ),
+                ),
+              ],
             ),
-            const SizedBox(width: 12),
-            // Короткая подпись — кнопка помещается даже на узком экране
-            // с крупным шрифтом; иконка чата показывает, что это WhatsApp.
+            const SizedBox(height: 8),
             FilledButton.icon(
               onPressed: onCheckout,
               icon: const Icon(Icons.chat_bubble_outline),
-              label: const Text('Заказать'),
+              label: const Text(
+                'Заказать в WhatsApp',
+                overflow: TextOverflow.ellipsis,
+              ),
             ),
           ],
         ),

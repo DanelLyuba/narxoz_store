@@ -19,7 +19,11 @@ class FeatureStrip extends StatelessWidget {
 
     return LayoutBuilder(
       builder: (context, constraints) {
-        final columns = constraints.maxWidth >= 640 ? 4 : 2;
+        // Крупный системный шрифт → одна колонка, чтобы слова не рвались.
+        final textScale = MediaQuery.textScalerOf(context).scale(14) / 14;
+        final columns = constraints.maxWidth >= 640
+            ? 4
+            : (constraints.maxWidth / textScale >= 260 ? 2 : 1);
         // -2: запас на рамку контейнера.
         final itemWidth = ((constraints.maxWidth - 2) / columns).floorToDouble();
 

@@ -27,7 +27,12 @@ class WhySection extends StatelessWidget {
           const SizedBox(height: 16),
           LayoutBuilder(
             builder: (context, constraints) {
-              final columns = constraints.maxWidth >= 640 ? 4 : 2;
+              // Крупный системный шрифт → одна колонка, чтобы слова не рвались.
+              final textScale =
+                  MediaQuery.textScalerOf(context).scale(14) / 14;
+              final columns = constraints.maxWidth >= 640
+                  ? 4
+                  : (constraints.maxWidth / textScale >= 260 ? 2 : 1);
               const spacing = 12.0;
               final width =
                   ((constraints.maxWidth - spacing * (columns - 1)) / columns)

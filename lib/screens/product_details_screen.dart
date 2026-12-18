@@ -299,56 +299,67 @@ class _BottomBar extends StatelessWidget {
         .state
         .quantityOf(CartItemKey.of(product, size));
 
+    // Цена — отдельной строкой, кнопки — под ней: ничего не обрезается
+    // даже на узком экране с крупным шрифтом.
     return SafeArea(
       child: Padding(
         padding: const EdgeInsets.fromLTRB(16, 8, 16, 12),
-        child: Row(
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            Expanded(
-              child: Column(
-                mainAxisSize: MainAxisSize.min,
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Text(
+            Row(
+              crossAxisAlignment: CrossAxisAlignment.center,
+              children: [
+                Expanded(
+                  child: Text(
                     formatPrice(price),
-                    maxLines: 1,
-                    overflow: TextOverflow.ellipsis,
                     style: theme.textTheme.titleLarge?.copyWith(
                       fontWeight: FontWeight.w800,
                     ),
                   ),
-                  if (inCart > 0)
-                    Text(
-                      'В корзине: $inCart',
-                      style: theme.textTheme.labelMedium?.copyWith(
-                        color: theme.colorScheme.primary,
-                      ),
+                ),
+                if (inCart > 0)
+                  Text(
+                    'В корзине: $inCart',
+                    style: theme.textTheme.labelMedium?.copyWith(
+                      color: theme.colorScheme.primary,
                     ),
-                ],
-              ),
+                  ),
+              ],
             ),
-            const SizedBox(width: 8),
-            IconButton.outlined(
-              tooltip: 'Заказать в WhatsApp',
-              onPressed: () => openWhatsApp(context, _orderMessage(product, size)),
-              icon: const Icon(Icons.chat_bubble_outline),
-            ),
-            const SizedBox(width: 8),
-            FilledButton.icon(
-              onPressed: () {
-                // read в обработчике нажатия.
-                context.read<CartCubit>().addProduct(product, size: size);
-                ScaffoldMessenger.of(context)
-                  ..hideCurrentSnackBar()
-                  ..showSnackBar(
-                    const SnackBar(
-                      content: Text('Добавлено в корзину'),
-                      duration: Duration(seconds: 2),
+            const SizedBox(height: 8),
+            Row(
+              children: [
+                IconButton.outlined(
+                  tooltip: 'Заказать в WhatsApp',
+                  onPressed: () =>
+                      openWhatsApp(context, _orderMessage(product, size)),
+                  icon: const Icon(Icons.chat_bubble_outline),
+                ),
+                const SizedBox(width: 8),
+                Expanded(
+                  child: FilledButton.icon(
+                    onPressed: () {
+                      // read в обработчике нажатия.
+                      context.read<CartCubit>().addProduct(product, size: size);
+                      ScaffoldMessenger.of(context)
+                        ..hideCurrentSnackBar()
+                        ..showSnackBar(
+                          const SnackBar(
+                            content: Text('Добавлено в корзину'),
+                            duration: Duration(seconds: 2),
+                          ),
+                        );
+                    },
+                    icon: const Icon(Icons.add_shopping_cart),
+                    label: const Text(
+                      'В корзину',
+                      overflow: TextOverflow.ellipsis,
                     ),
-                  );
-              },
-              icon: const Icon(Icons.add_shopping_cart),
-              label: const Text('В корзину'),
+                  ),
+                ),
+              ],
             ),
           ],
         ),
