@@ -1,175 +1,2300 @@
 [
   {
     "id": "1",
-    "name": "Мойка односекционная 500×500",
+    "slug": "moyka-svarnaya-ocinkovka",
+    "name": "Мойка сварная, фартук оцинкованный",
     "category": "Мойки",
-    "description": "Мойка из нержавеющей стали AISI 430 на каркасе из профильной трубы. Регулируемые ножки, слив и сифон в комплекте.",
+    "description": "Чаша AISI 430, 0,8 мм; фартук и ножки оцинкованные; разборная.",
     "price": 44000,
     "unit": "шт",
     "inStock": true,
+    "widthLabel": "Ширина",
     "images": [
-      "https://placehold.co/800x600/F1F4F8/152B45/png?text=Sink+500x500",
-      "https://placehold.co/800x600/F1F4F8/152B45/png?text=Sink+side+view"
+      "https://img.nova-steel.kz/products/moyka-svarnaya-ocinkovka.jpg?v=2",
+      "https://img.nova-steel.kz/products/moyka-svarnaya-ocinkovka-2.jpg?v=2",
+      "https://img.nova-steel.kz/products/moyka-svarnaya-ocinkovka-3.jpg?v=2",
+      "https://img.nova-steel.kz/products/moyka-svarnaya-ocinkovka-4.jpg?v=2"
+    ],
+    "specs": [
+      {
+        "title": "Чаша",
+        "value": "Сварная, AISI 430, 0,8 мм"
+      },
+      {
+        "title": "Фартук",
+        "value": "Оцинкованная сталь, 0,8 мм"
+      },
+      {
+        "title": "Ножки",
+        "value": "Оцинкованный уголок, 1,2 мм"
+      },
+      {
+        "title": "Пристенный борт",
+        "value": "Есть; по желанию уберём, цена та же"
+      },
+      {
+        "title": "Исполнение",
+        "value": "Разборное"
+      },
+      {
+        "title": "Производство",
+        "value": "Казахстан"
+      }
+    ],
+    "sizes": [
+      {
+        "length": 600,
+        "width": 600,
+        "bowl": 250,
+        "price": 44000
+      },
+      {
+        "length": 600,
+        "width": 700,
+        "bowl": 250,
+        "price": 49000
+      },
+      {
+        "length": 600,
+        "width": 800,
+        "bowl": 250,
+        "price": 55000
+      },
+      {
+        "length": 600,
+        "width": 600,
+        "bowl": 300,
+        "price": 47000
+      },
+      {
+        "length": 600,
+        "width": 700,
+        "bowl": 300,
+        "price": 52000
+      },
+      {
+        "length": 600,
+        "width": 800,
+        "bowl": 300,
+        "price": 59000
+      },
+      {
+        "length": 1200,
+        "width": 600,
+        "bowl": 250,
+        "price": 57000
+      },
+      {
+        "length": 1200,
+        "width": 700,
+        "bowl": 250,
+        "price": 59900
+      },
+      {
+        "length": 1200,
+        "width": 800,
+        "bowl": 250,
+        "price": 66000
+      },
+      {
+        "length": 1200,
+        "width": 600,
+        "bowl": 300,
+        "price": 59900
+      },
+      {
+        "length": 1200,
+        "width": 700,
+        "bowl": 300,
+        "price": 63000
+      },
+      {
+        "length": 1200,
+        "width": 800,
+        "bowl": 300,
+        "price": 69000
+      },
+      {
+        "length": 1400,
+        "width": 600,
+        "bowl": 250,
+        "price": 78000
+      },
+      {
+        "length": 1400,
+        "width": 700,
+        "bowl": 250,
+        "price": 82000
+      },
+      {
+        "length": 1400,
+        "width": 800,
+        "bowl": 250,
+        "price": 84000
+      },
+      {
+        "length": 1400,
+        "width": 600,
+        "bowl": 300,
+        "price": 79000
+      },
+      {
+        "length": 1400,
+        "width": 700,
+        "bowl": 300,
+        "price": 84000
+      },
+      {
+        "length": 1400,
+        "width": 800,
+        "bowl": 300,
+        "price": 88000
+      },
+      {
+        "length": 900,
+        "width": 700,
+        "bowl": 300,
+        "price": 57000
+      },
+      {
+        "length": 900,
+        "width": 800,
+        "bowl": 300,
+        "price": 60000
+      },
+      {
+        "length": 900,
+        "width": 900,
+        "bowl": 300,
+        "price": 66000
+      },
+      {
+        "length": 900,
+        "width": 700,
+        "bowl": 400,
+        "price": 68400
+      },
+      {
+        "length": 900,
+        "width": 800,
+        "bowl": 400,
+        "price": 74400
+      },
+      {
+        "length": 900,
+        "width": 900,
+        "bowl": 400,
+        "price": 82800
+      },
+      {
+        "length": 900,
+        "width": 700,
+        "bowl": 450,
+        "price": 70800
+      },
+      {
+        "length": 900,
+        "width": 800,
+        "bowl": 450,
+        "price": 76800
+      },
+      {
+        "length": 900,
+        "width": 900,
+        "bowl": 450,
+        "price": 88800
+      }
     ]
   },
   {
     "id": "2",
-    "name": "Мойка двухсекционная 1000×500",
+    "slug": "moyka-svarnaya-aisi-430",
+    "name": "Мойка сварная, фартук AISI 430",
     "category": "Мойки",
-    "description": "Мойка из нержавеющей стали AISI 430 на каркасе из профильной трубы. Регулируемые ножки, слив и сифон в комплекте.",
-    "price": 68000,
+    "description": "Чаша и фартук AISI 430; ножки AISI 430, 1,5 мм; разборная.",
+    "price": 54000,
     "unit": "шт",
     "inStock": true,
+    "widthLabel": "Ширина",
     "images": [
-      "https://placehold.co/800x600/F1F4F8/152B45/png?text=Double+sink+1000",
-      "https://placehold.co/800x600/F1F4F8/152B45/png?text=Double+sink+top"
+      "https://img.nova-steel.kz/products/moyka-svarnaya-aisi-430.jpg?v=2",
+      "https://img.nova-steel.kz/products/moyka-svarnaya-aisi-430-2.jpg?v=2",
+      "https://img.nova-steel.kz/products/moyka-svarnaya-aisi-430-3.jpg?v=2",
+      "https://img.nova-steel.kz/products/moyka-svarnaya-aisi-430-4.jpg?v=2"
+    ],
+    "specs": [
+      {
+        "title": "Чаша",
+        "value": "Сварная, AISI 430, 0,8 мм"
+      },
+      {
+        "title": "Фартук",
+        "value": "AISI 430, 0,8 мм"
+      },
+      {
+        "title": "Ножки",
+        "value": "Уголок AISI 430, 1,5 мм"
+      },
+      {
+        "title": "Пристенный борт",
+        "value": "Есть; по желанию уберём, цена та же"
+      },
+      {
+        "title": "Исполнение",
+        "value": "Разборное"
+      },
+      {
+        "title": "Производство",
+        "value": "Казахстан"
+      }
+    ],
+    "sizes": [
+      {
+        "length": 600,
+        "width": 600,
+        "bowl": 250,
+        "price": 54000
+      },
+      {
+        "length": 600,
+        "width": 700,
+        "bowl": 250,
+        "price": 59000
+      },
+      {
+        "length": 600,
+        "width": 800,
+        "bowl": 250,
+        "price": 65000
+      },
+      {
+        "length": 600,
+        "width": 600,
+        "bowl": 300,
+        "price": 57000
+      },
+      {
+        "length": 600,
+        "width": 700,
+        "bowl": 300,
+        "price": 62000
+      },
+      {
+        "length": 600,
+        "width": 800,
+        "bowl": 300,
+        "price": 69000
+      },
+      {
+        "length": 1200,
+        "width": 600,
+        "bowl": 250,
+        "price": 67000
+      },
+      {
+        "length": 1200,
+        "width": 700,
+        "bowl": 250,
+        "price": 69900
+      },
+      {
+        "length": 1200,
+        "width": 800,
+        "bowl": 250,
+        "price": 77000
+      },
+      {
+        "length": 1200,
+        "width": 600,
+        "bowl": 300,
+        "price": 69000
+      },
+      {
+        "length": 1200,
+        "width": 700,
+        "bowl": 300,
+        "price": 73000
+      },
+      {
+        "length": 1200,
+        "width": 800,
+        "bowl": 300,
+        "price": 79000
+      },
+      {
+        "length": 1400,
+        "width": 600,
+        "bowl": 250,
+        "price": 87000
+      },
+      {
+        "length": 1400,
+        "width": 700,
+        "bowl": 250,
+        "price": 89000
+      },
+      {
+        "length": 1400,
+        "width": 800,
+        "bowl": 250,
+        "price": 92000
+      },
+      {
+        "length": 1400,
+        "width": 600,
+        "bowl": 300,
+        "price": 89000
+      },
+      {
+        "length": 1400,
+        "width": 700,
+        "bowl": 300,
+        "price": 92000
+      },
+      {
+        "length": 1400,
+        "width": 800,
+        "bowl": 300,
+        "price": 99000
+      },
+      {
+        "length": 900,
+        "width": 700,
+        "bowl": 300,
+        "price": 67000
+      },
+      {
+        "length": 900,
+        "width": 800,
+        "bowl": 300,
+        "price": 69000
+      },
+      {
+        "length": 900,
+        "width": 900,
+        "bowl": 300,
+        "price": 75000
+      },
+      {
+        "length": 900,
+        "width": 700,
+        "bowl": 400,
+        "price": 69000
+      },
+      {
+        "length": 900,
+        "width": 800,
+        "bowl": 400,
+        "price": 75000
+      },
+      {
+        "length": 900,
+        "width": 900,
+        "bowl": 400,
+        "price": 82000
+      },
+      {
+        "length": 900,
+        "width": 700,
+        "bowl": 450,
+        "price": 72000
+      },
+      {
+        "length": 900,
+        "width": 800,
+        "bowl": 450,
+        "price": 78000
+      },
+      {
+        "length": 900,
+        "width": 900,
+        "bowl": 450,
+        "price": 88000
+      }
     ]
   },
   {
     "id": "3",
-    "name": "Мойка с рабочей поверхностью 1200×600",
+    "slug": "moyka-celnotyanutaya-aisi-304",
+    "name": "Мойка цельнотянутая AISI 304",
     "category": "Мойки",
-    "description": "Мойка из нержавеющей стали AISI 430 на каркасе из профильной трубы. Регулируемые ножки, слив и сифон в комплекте.",
-    "price": 79000,
+    "description": "Цельнотянутая чаша AISI 304, 0,8 мм; ножки — профиль AISI 201; сварная.",
+    "price": 70000,
     "unit": "шт",
     "inStock": true,
+    "widthLabel": "Ширина",
     "images": [
-      "https://placehold.co/800x600/F1F4F8/152B45/png?text=Sink+with+table+1200",
-      "https://placehold.co/800x600/F1F4F8/152B45/png?text=Sink+detail",
-      "https://placehold.co/800x600/F1F4F8/152B45/png?text=Sink+installed"
+      "https://img.nova-steel.kz/products/moyka-celnotyanutaya-aisi-304.jpg?v=2",
+      "https://img.nova-steel.kz/products/moyka-celnotyanutaya-aisi-304-2.jpg?v=2",
+      "https://img.nova-steel.kz/products/moyka-celnotyanutaya-aisi-304-3.jpg?v=2"
+    ],
+    "specs": [
+      {
+        "title": "Чаша",
+        "value": "Цельнотянутая, AISI 304, 0,8 мм"
+      },
+      {
+        "title": "Фартук",
+        "value": "AISI 304, 0,8 мм"
+      },
+      {
+        "title": "Ножки",
+        "value": "Профиль 40×40, AISI 201, 1 мм"
+      },
+      {
+        "title": "Пристенный борт",
+        "value": "Есть; по желанию уберём, цена та же"
+      },
+      {
+        "title": "Исполнение",
+        "value": "Сварное"
+      },
+      {
+        "title": "Производство",
+        "value": "Казахстан"
+      }
+    ],
+    "sizes": [
+      {
+        "length": 600,
+        "width": 600,
+        "bowl": 250,
+        "price": 89000
+      },
+      {
+        "length": 600,
+        "width": 700,
+        "bowl": 250,
+        "price": 95000
+      },
+      {
+        "length": 600,
+        "width": 800,
+        "bowl": 250,
+        "price": 107000
+      },
+      {
+        "length": 600,
+        "width": 600,
+        "bowl": 300,
+        "price": 95000
+      },
+      {
+        "length": 600,
+        "width": 700,
+        "bowl": 300,
+        "price": 105000
+      },
+      {
+        "length": 600,
+        "width": 800,
+        "bowl": 300,
+        "price": 115000
+      },
+      {
+        "length": 1200,
+        "width": 600,
+        "bowl": 250,
+        "price": 135000
+      },
+      {
+        "length": 1200,
+        "width": 700,
+        "bowl": 250,
+        "price": 145000
+      },
+      {
+        "length": 1200,
+        "width": 800,
+        "bowl": 250,
+        "price": 152000
+      },
+      {
+        "length": 1200,
+        "width": 600,
+        "bowl": 300,
+        "price": 145000
+      },
+      {
+        "length": 1200,
+        "width": 700,
+        "bowl": 300,
+        "price": 155000
+      },
+      {
+        "length": 1200,
+        "width": 800,
+        "bowl": 300,
+        "price": 175000
+      },
+      {
+        "length": 1400,
+        "width": 600,
+        "bowl": 250,
+        "price": 160000
+      },
+      {
+        "length": 1400,
+        "width": 700,
+        "bowl": 250,
+        "price": 179000
+      },
+      {
+        "length": 1400,
+        "width": 800,
+        "bowl": 250,
+        "price": 195000
+      },
+      {
+        "length": 1400,
+        "width": 600,
+        "bowl": 300,
+        "price": 175000
+      },
+      {
+        "length": 1400,
+        "width": 700,
+        "bowl": 300,
+        "price": 185000
+      },
+      {
+        "length": 1400,
+        "width": 800,
+        "bowl": 300,
+        "price": 210000
+      },
+      {
+        "length": 900,
+        "width": 800,
+        "bowl": 300,
+        "price": 70000
+      },
+      {
+        "length": 900,
+        "width": 900,
+        "bowl": 300,
+        "price": 73000
+      },
+      {
+        "length": 900,
+        "width": 1000,
+        "bowl": 300,
+        "price": 78000
+      },
+      {
+        "length": 900,
+        "width": 800,
+        "bowl": 400,
+        "price": 72000
+      },
+      {
+        "length": 900,
+        "width": 900,
+        "bowl": 400,
+        "price": 75000
+      },
+      {
+        "length": 900,
+        "width": 1000,
+        "bowl": 400,
+        "price": 80000
+      },
+      {
+        "length": 900,
+        "width": 800,
+        "bowl": 450,
+        "price": 75000
+      },
+      {
+        "length": 900,
+        "width": 900,
+        "bowl": 450,
+        "price": 78000
+      },
+      {
+        "length": 900,
+        "width": 1000,
+        "bowl": 450,
+        "price": 88000
+      }
     ]
   },
   {
     "id": "4",
-    "name": "Стол разделочный 600×600",
+    "slug": "stol-ocinkovka-malyy",
+    "name": "Стол малый, ножки оцинкованные",
     "category": "Столы",
-    "description": "Производственный стол из нержавеющей стали AISI 430 с нижней полкой. Пристенный борт уберём, если не нужен, — цена та же.",
+    "description": "Столешница AISI 430, 0,8 мм на ДСП; полка и ножки оцинкованные; длина 600 мм.",
     "price": 27600,
     "unit": "шт",
     "inStock": true,
+    "widthLabel": "Ширина",
     "images": [
-      "https://placehold.co/800x600/F1F4F8/152B45/png?text=Table+600x600",
-      "https://placehold.co/800x600/F1F4F8/152B45/png?text=Table+shelf"
+      "https://img.nova-steel.kz/products/stol-ocinkovka-malyy.jpg?v=2",
+      "https://img.nova-steel.kz/products/stol-ocinkovka-malyy-2.jpg?v=2"
+    ],
+    "specs": [
+      {
+        "title": "Столешница",
+        "value": "AISI 430, 0,8 мм, подложка ДСП"
+      },
+      {
+        "title": "Нижняя полка",
+        "value": "Оцинкованная сталь, 0,8 мм"
+      },
+      {
+        "title": "Ножки",
+        "value": "Оцинкованный уголок, 1,2 мм"
+      },
+      {
+        "title": "Пристенный борт",
+        "value": "Есть; по желанию уберём, цена та же"
+      },
+      {
+        "title": "Исполнение",
+        "value": "Разборное"
+      },
+      {
+        "title": "Производство",
+        "value": "Казахстан"
+      }
+    ],
+    "sizes": [
+      {
+        "length": 600,
+        "width": 600,
+        "price": 27600
+      },
+      {
+        "length": 600,
+        "width": 700,
+        "price": 30000
+      },
+      {
+        "length": 600,
+        "width": 800,
+        "price": 32400
+      }
     ]
   },
   {
     "id": "5",
-    "name": "Стол с полкой 1000×600",
+    "slug": "stol-ocinkovka",
+    "name": "Стол разборный, ножки оцинкованные",
     "category": "Столы",
-    "description": "Производственный стол из нержавеющей стали AISI 430 с нижней полкой. Пристенный борт уберём, если не нужен, — цена та же.",
-    "price": 36500,
+    "description": "Столешница AISI 430, 0,8 мм на ДСП; полка и ножки оцинкованные; длина от 1000 мм.",
+    "price": 32400,
     "unit": "шт",
     "inStock": true,
+    "widthLabel": "Ширина",
     "images": [
-      "https://placehold.co/800x600/F1F4F8/152B45/png?text=Table+1000x600",
-      "https://placehold.co/800x600/F1F4F8/152B45/png?text=Table+side+view"
+      "https://img.nova-steel.kz/products/stol-ocinkovka.jpg?v=2",
+      "https://img.nova-steel.kz/products/stol-ocinkovka-2.jpg?v=2"
+    ],
+    "specs": [
+      {
+        "title": "Столешница",
+        "value": "AISI 430, 0,8 мм, подложка ДСП"
+      },
+      {
+        "title": "Нижняя полка",
+        "value": "Оцинкованная сталь, 0,8 мм"
+      },
+      {
+        "title": "Ножки",
+        "value": "Оцинкованный уголок, 1,2 мм"
+      },
+      {
+        "title": "Пристенный борт",
+        "value": "Есть; по желанию уберём, цена та же"
+      },
+      {
+        "title": "Исполнение",
+        "value": "Разборное"
+      },
+      {
+        "title": "Производство",
+        "value": "Казахстан"
+      }
+    ],
+    "sizes": [
+      {
+        "length": 1000,
+        "width": 600,
+        "price": 32400
+      },
+      {
+        "length": 1000,
+        "width": 700,
+        "price": 34800
+      },
+      {
+        "length": 1000,
+        "width": 800,
+        "price": 37200
+      },
+      {
+        "length": 1150,
+        "width": 600,
+        "price": 38400
+      },
+      {
+        "length": 1150,
+        "width": 700,
+        "price": 40800
+      },
+      {
+        "length": 1150,
+        "width": 800,
+        "price": 43200
+      },
+      {
+        "length": 1200,
+        "width": 600,
+        "price": 44400
+      },
+      {
+        "length": 1200,
+        "width": 700,
+        "price": 46800
+      },
+      {
+        "length": 1200,
+        "width": 800,
+        "price": 49200
+      },
+      {
+        "length": 1300,
+        "width": 600,
+        "price": 50400
+      },
+      {
+        "length": 1300,
+        "width": 700,
+        "price": 52800
+      },
+      {
+        "length": 1300,
+        "width": 800,
+        "price": 55200
+      },
+      {
+        "length": 1400,
+        "width": 600,
+        "price": 56400
+      },
+      {
+        "length": 1400,
+        "width": 700,
+        "price": 58800
+      },
+      {
+        "length": 1400,
+        "width": 800,
+        "price": 61200
+      },
+      {
+        "length": 1500,
+        "width": 600,
+        "price": 66000
+      },
+      {
+        "length": 1500,
+        "width": 700,
+        "price": 68400
+      },
+      {
+        "length": 1500,
+        "width": 800,
+        "price": 70800
+      },
+      {
+        "length": 1800,
+        "width": 600,
+        "price": 72000
+      },
+      {
+        "length": 1800,
+        "width": 700,
+        "price": 74400
+      },
+      {
+        "length": 1800,
+        "width": 800,
+        "price": 76800
+      }
     ]
   },
   {
     "id": "6",
-    "name": "Стол с бортом 1200×700",
+    "slug": "stol-aisi-430",
+    "name": "Стол разборный, ножки AISI 430",
     "category": "Столы",
-    "description": "Производственный стол из нержавеющей стали AISI 430 с нижней полкой. Пристенный борт уберём, если не нужен, — цена та же.",
-    "price": 42800,
+    "description": "Столешница AISI 430, 0,8 мм на ДСП; ножки AISI 430; разборный.",
+    "price": 48000,
     "unit": "шт",
     "inStock": true,
+    "widthLabel": "Ширина",
     "images": [
-      "https://placehold.co/800x600/F1F4F8/152B45/png?text=Table+1200x700",
-      "https://placehold.co/800x600/F1F4F8/152B45/png?text=Table+backsplash",
-      "https://placehold.co/800x600/F1F4F8/152B45/png?text=Table+in+kitchen"
+      "https://img.nova-steel.kz/products/stol-aisi-430.jpg?v=2",
+      "https://img.nova-steel.kz/products/stol-aisi-430-2.jpg?v=2"
+    ],
+    "specs": [
+      {
+        "title": "Столешница",
+        "value": "AISI 430, 0,8 мм, подложка ДСП"
+      },
+      {
+        "title": "Нижняя полка",
+        "value": "Оцинкованная сталь, 0,8 мм"
+      },
+      {
+        "title": "Ножки",
+        "value": "Уголок AISI 430, 1,5 мм"
+      },
+      {
+        "title": "Пристенный борт",
+        "value": "Есть; по желанию уберём, цена та же"
+      },
+      {
+        "title": "Исполнение",
+        "value": "Разборное"
+      },
+      {
+        "title": "Производство",
+        "value": "Казахстан"
+      }
+    ],
+    "sizes": [
+      {
+        "length": 600,
+        "width": 600,
+        "price": 48000
+      },
+      {
+        "length": 600,
+        "width": 700,
+        "price": 51600
+      },
+      {
+        "length": 600,
+        "width": 800,
+        "price": 55200
+      },
+      {
+        "length": 1000,
+        "width": 600,
+        "price": 54000
+      },
+      {
+        "length": 1000,
+        "width": 700,
+        "price": 57600
+      },
+      {
+        "length": 1000,
+        "width": 800,
+        "price": 61200
+      },
+      {
+        "length": 1150,
+        "width": 600,
+        "price": 66000
+      },
+      {
+        "length": 1150,
+        "width": 700,
+        "price": 69600
+      },
+      {
+        "length": 1150,
+        "width": 800,
+        "price": 73200
+      },
+      {
+        "length": 1200,
+        "width": 600,
+        "price": 72000
+      },
+      {
+        "length": 1200,
+        "width": 700,
+        "price": 75600
+      },
+      {
+        "length": 1200,
+        "width": 800,
+        "price": 79200
+      },
+      {
+        "length": 1300,
+        "width": 600,
+        "price": 81600
+      },
+      {
+        "length": 1300,
+        "width": 700,
+        "price": 85200
+      },
+      {
+        "length": 1300,
+        "width": 800,
+        "price": 88800
+      },
+      {
+        "length": 1400,
+        "width": 600,
+        "price": 84000
+      },
+      {
+        "length": 1400,
+        "width": 700,
+        "price": 87600
+      },
+      {
+        "length": 1400,
+        "width": 800,
+        "price": 91200
+      },
+      {
+        "length": 1500,
+        "width": 600,
+        "price": 90000
+      },
+      {
+        "length": 1500,
+        "width": 700,
+        "price": 91200
+      },
+      {
+        "length": 1500,
+        "width": 800,
+        "price": 94800
+      },
+      {
+        "length": 1800,
+        "width": 600,
+        "price": 92400
+      },
+      {
+        "length": 1800,
+        "width": 700,
+        "price": 96000
+      },
+      {
+        "length": 1800,
+        "width": 800,
+        "price": 99600
+      }
     ]
   },
   {
     "id": "7",
-    "name": "Стол с бортом 1500×700",
+    "slug": "stol-svarnoy",
+    "name": "Стол сварной, полка и ножки AISI 430",
     "category": "Столы",
-    "description": "Производственный стол из нержавеющей стали AISI 430 с нижней полкой. Пристенный борт уберём, если не нужен, — цена та же.",
-    "price": 51900,
+    "description": "Столешница и полка AISI 430, 0,8 мм; ножки — профиль 40×40; сварной.",
+    "price": 54000,
     "unit": "шт",
-    "inStock": false,
+    "inStock": true,
+    "widthLabel": "Ширина",
     "images": [
-      "https://placehold.co/800x600/F1F4F8/152B45/png?text=Table+1500x700",
-      "https://placehold.co/800x600/F1F4F8/152B45/png?text=Table+top+view"
+      "https://img.nova-steel.kz/products/stol-svarnoy.jpg?v=2",
+      "https://img.nova-steel.kz/products/stol-svarnoy-2.jpg?v=2",
+      "https://img.nova-steel.kz/products/stol-svarnoy-3.jpg?v=2"
+    ],
+    "specs": [
+      {
+        "title": "Столешница",
+        "value": "AISI 430, 0,8 мм, подложка ДСП"
+      },
+      {
+        "title": "Нижняя полка",
+        "value": "AISI 430, 0,8 мм"
+      },
+      {
+        "title": "Ножки",
+        "value": "Профиль 40×40, AISI 430, 1 мм"
+      },
+      {
+        "title": "Пристенный борт",
+        "value": "Есть; по желанию уберём, цена та же"
+      },
+      {
+        "title": "Исполнение",
+        "value": "Сварное"
+      },
+      {
+        "title": "Производство",
+        "value": "Казахстан"
+      }
+    ],
+    "sizes": [
+      {
+        "length": 600,
+        "width": 600,
+        "price": 54000
+      },
+      {
+        "length": 600,
+        "width": 700,
+        "price": 57600
+      },
+      {
+        "length": 600,
+        "width": 800,
+        "price": 61200
+      },
+      {
+        "length": 1000,
+        "width": 600,
+        "price": 60000
+      },
+      {
+        "length": 1000,
+        "width": 700,
+        "price": 63600
+      },
+      {
+        "length": 1000,
+        "width": 800,
+        "price": 67200
+      },
+      {
+        "length": 1150,
+        "width": 600,
+        "price": 72000
+      },
+      {
+        "length": 1150,
+        "width": 700,
+        "price": 75600
+      },
+      {
+        "length": 1150,
+        "width": 800,
+        "price": 79200
+      },
+      {
+        "length": 1200,
+        "width": 600,
+        "price": 78000
+      },
+      {
+        "length": 1200,
+        "width": 700,
+        "price": 81600
+      },
+      {
+        "length": 1200,
+        "width": 800,
+        "price": 85200
+      },
+      {
+        "length": 1300,
+        "width": 600,
+        "price": 87600
+      },
+      {
+        "length": 1300,
+        "width": 700,
+        "price": 88800
+      },
+      {
+        "length": 1300,
+        "width": 800,
+        "price": 92400
+      },
+      {
+        "length": 1400,
+        "width": 600,
+        "price": 90000
+      },
+      {
+        "length": 1400,
+        "width": 700,
+        "price": 93600
+      },
+      {
+        "length": 1400,
+        "width": 800,
+        "price": 97200
+      },
+      {
+        "length": 1500,
+        "width": 600,
+        "price": 94800
+      },
+      {
+        "length": 1500,
+        "width": 700,
+        "price": 97200
+      },
+      {
+        "length": 1500,
+        "width": 800,
+        "price": 100800
+      },
+      {
+        "length": 1800,
+        "width": 600,
+        "price": 99600
+      },
+      {
+        "length": 1800,
+        "width": 700,
+        "price": 102000
+      },
+      {
+        "length": 1800,
+        "width": 800,
+        "price": 105600
+      }
     ]
   },
   {
     "id": "8",
-    "name": "Стеллаж 4 полки 800×400×1800",
+    "slug": "stellazh-ocinkovka",
+    "name": "Стеллаж, 4 полки, ножки оцинкованные",
     "category": "Стеллажи",
-    "description": "Сборный стеллаж из нержавеющей стали со сплошными полками. Нагрузка на полку до 100 кг.",
+    "description": "Полки AISI 430, 0,8 мм; ножки оцинкованные; разборный; длина до 1500 мм.",
     "price": 48000,
     "unit": "шт",
     "inStock": true,
+    "widthLabel": "Глубина",
     "images": [
-      "https://placehold.co/800x600/F1F4F8/152B45/png?text=Rack+800x400",
-      "https://placehold.co/800x600/F1F4F8/152B45/png?text=Rack+shelves"
+      "https://img.nova-steel.kz/products/stellazh-ocinkovka.jpg?v=2",
+      "https://img.nova-steel.kz/products/stellazh-ocinkovka-2.jpg?v=2"
+    ],
+    "specs": [
+      {
+        "title": "Полки",
+        "value": "4 шт., AISI 430, 0,8 мм"
+      },
+      {
+        "title": "Усиление",
+        "value": "Продольные рёбра жёсткости"
+      },
+      {
+        "title": "Ножки",
+        "value": "Оцинкованный уголок, 1,2 мм"
+      },
+      {
+        "title": "Исполнение",
+        "value": "Разборное"
+      },
+      {
+        "title": "Производство",
+        "value": "Казахстан"
+      }
+    ],
+    "sizes": [
+      {
+        "length": 600,
+        "width": 400,
+        "price": 48000
+      },
+      {
+        "length": 600,
+        "width": 450,
+        "price": 50400
+      },
+      {
+        "length": 600,
+        "width": 500,
+        "price": 54000
+      },
+      {
+        "length": 600,
+        "width": 600,
+        "price": 56400
+      },
+      {
+        "length": 1000,
+        "width": 400,
+        "price": 60000
+      },
+      {
+        "length": 1000,
+        "width": 450,
+        "price": 62400
+      },
+      {
+        "length": 1000,
+        "width": 500,
+        "price": 66000
+      },
+      {
+        "length": 1000,
+        "width": 600,
+        "price": 68400
+      },
+      {
+        "length": 1150,
+        "width": 400,
+        "price": 62400
+      },
+      {
+        "length": 1150,
+        "width": 450,
+        "price": 64800
+      },
+      {
+        "length": 1150,
+        "width": 500,
+        "price": 68400
+      },
+      {
+        "length": 1150,
+        "width": 600,
+        "price": 70800
+      },
+      {
+        "length": 1200,
+        "width": 400,
+        "price": 64800
+      },
+      {
+        "length": 1200,
+        "width": 450,
+        "price": 66000
+      },
+      {
+        "length": 1200,
+        "width": 500,
+        "price": 69600
+      },
+      {
+        "length": 1200,
+        "width": 600,
+        "price": 72000
+      },
+      {
+        "length": 1300,
+        "width": 400,
+        "price": 66000
+      },
+      {
+        "length": 1300,
+        "width": 450,
+        "price": 68400
+      },
+      {
+        "length": 1300,
+        "width": 500,
+        "price": 72000
+      },
+      {
+        "length": 1300,
+        "width": 600,
+        "price": 78000
+      },
+      {
+        "length": 1400,
+        "width": 400,
+        "price": 68400
+      },
+      {
+        "length": 1400,
+        "width": 450,
+        "price": 72000
+      },
+      {
+        "length": 1400,
+        "width": 500,
+        "price": 78000
+      },
+      {
+        "length": 1400,
+        "width": 600,
+        "price": 84000
+      },
+      {
+        "length": 1500,
+        "width": 400,
+        "price": 69600
+      },
+      {
+        "length": 1500,
+        "width": 450,
+        "price": 74400
+      },
+      {
+        "length": 1500,
+        "width": 500,
+        "price": 80400
+      },
+      {
+        "length": 1500,
+        "width": 600,
+        "price": 86400
+      }
     ]
   },
   {
     "id": "9",
-    "name": "Стеллаж 4 полки 1000×500×1800",
+    "slug": "stellazh-aisi-430",
+    "name": "Стеллаж, 4 полки, ножки AISI 430",
     "category": "Стеллажи",
-    "description": "Сборный стеллаж из нержавеющей стали со сплошными полками. Нагрузка на полку до 100 кг.",
-    "price": 56500,
+    "description": "Полки AISI 430, 0,8 мм; ножки AISI 430, 1,5 мм; разборный.",
+    "price": 54000,
     "unit": "шт",
     "inStock": true,
+    "widthLabel": "Глубина",
     "images": [
-      "https://placehold.co/800x600/F1F4F8/152B45/png?text=Rack+1000x500",
-      "https://placehold.co/800x600/F1F4F8/152B45/png?text=Rack+side+view"
+      "https://img.nova-steel.kz/products/stellazh-aisi-430.jpg?v=2",
+      "https://img.nova-steel.kz/products/stellazh-aisi-430-2.jpg?v=2"
+    ],
+    "specs": [
+      {
+        "title": "Полки",
+        "value": "4 шт., AISI 430, 0,8 мм"
+      },
+      {
+        "title": "Усиление",
+        "value": "Продольные рёбра жёсткости"
+      },
+      {
+        "title": "Ножки",
+        "value": "М-образный уголок AISI 430, 1,5 мм"
+      },
+      {
+        "title": "Исполнение",
+        "value": "Разборное"
+      },
+      {
+        "title": "Производство",
+        "value": "Казахстан"
+      }
+    ],
+    "sizes": [
+      {
+        "length": 600,
+        "width": 400,
+        "price": 54000
+      },
+      {
+        "length": 600,
+        "width": 450,
+        "price": 56400
+      },
+      {
+        "length": 600,
+        "width": 500,
+        "price": 60000
+      },
+      {
+        "length": 600,
+        "width": 600,
+        "price": 62400
+      },
+      {
+        "length": 1000,
+        "width": 400,
+        "price": 72000
+      },
+      {
+        "length": 1000,
+        "width": 450,
+        "price": 74400
+      },
+      {
+        "length": 1000,
+        "width": 500,
+        "price": 78000
+      },
+      {
+        "length": 1000,
+        "width": 600,
+        "price": 80400
+      },
+      {
+        "length": 1150,
+        "width": 400,
+        "price": 74400
+      },
+      {
+        "length": 1150,
+        "width": 450,
+        "price": 76800
+      },
+      {
+        "length": 1150,
+        "width": 500,
+        "price": 80400
+      },
+      {
+        "length": 1150,
+        "width": 600,
+        "price": 82800
+      },
+      {
+        "length": 1200,
+        "width": 400,
+        "price": 76200
+      },
+      {
+        "length": 1200,
+        "width": 450,
+        "price": 78000
+      },
+      {
+        "length": 1200,
+        "width": 500,
+        "price": 82800
+      },
+      {
+        "length": 1200,
+        "width": 600,
+        "price": 86400
+      },
+      {
+        "length": 1300,
+        "width": 400,
+        "price": 78000
+      },
+      {
+        "length": 1300,
+        "width": 450,
+        "price": 80400
+      },
+      {
+        "length": 1300,
+        "width": 500,
+        "price": 86400
+      },
+      {
+        "length": 1300,
+        "width": 600,
+        "price": 90000
+      },
+      {
+        "length": 1400,
+        "width": 400,
+        "price": 80400
+      },
+      {
+        "length": 1400,
+        "width": 450,
+        "price": 82800
+      },
+      {
+        "length": 1400,
+        "width": 500,
+        "price": 90000
+      },
+      {
+        "length": 1400,
+        "width": 600,
+        "price": 92400
+      },
+      {
+        "length": 1500,
+        "width": 400,
+        "price": 87600
+      },
+      {
+        "length": 1500,
+        "width": 450,
+        "price": 90000
+      },
+      {
+        "length": 1500,
+        "width": 500,
+        "price": 92400
+      },
+      {
+        "length": 1500,
+        "width": 600,
+        "price": 94800
+      },
+      {
+        "length": 1800,
+        "width": 400,
+        "price": 92000
+      },
+      {
+        "length": 1800,
+        "width": 450,
+        "price": 94000
+      },
+      {
+        "length": 1800,
+        "width": 500,
+        "price": 96000
+      },
+      {
+        "length": 1800,
+        "width": 600,
+        "price": 99800
+      }
     ]
   },
   {
     "id": "10",
-    "name": "Стеллаж 4 полки 1200×500×1800",
+    "slug": "stellazh-svarnoy",
+    "name": "Стеллаж сварной, 4 полки, профиль 40×40",
     "category": "Стеллажи",
-    "description": "Сборный стеллаж из нержавеющей стали со сплошными полками. Нагрузка на полку до 100 кг.",
-    "price": 63000,
+    "description": "Полки AISI 430, 0,8 мм; ножки — профиль 40×40; сварной.",
+    "price": 60000,
     "unit": "шт",
     "inStock": true,
+    "widthLabel": "Глубина",
     "images": [
-      "https://placehold.co/800x600/F1F4F8/152B45/png?text=Rack+1200x500",
-      "https://placehold.co/800x600/F1F4F8/152B45/png?text=Rack+in+storage",
-      "https://placehold.co/800x600/F1F4F8/152B45/png?text=Rack+detail"
+      "https://img.nova-steel.kz/products/stellazh-svarnoy.jpg?v=2",
+      "https://img.nova-steel.kz/products/stellazh-svarnoy-2.jpg?v=2"
+    ],
+    "specs": [
+      {
+        "title": "Полки",
+        "value": "4 шт., AISI 430, 0,8 мм"
+      },
+      {
+        "title": "Усиление",
+        "value": "Продольные рёбра жёсткости"
+      },
+      {
+        "title": "Ножки",
+        "value": "Профиль 40×40, AISI 430, 1 мм"
+      },
+      {
+        "title": "Исполнение",
+        "value": "Сварное"
+      },
+      {
+        "title": "Производство",
+        "value": "Казахстан"
+      }
+    ],
+    "sizes": [
+      {
+        "length": 600,
+        "width": 400,
+        "price": 60000
+      },
+      {
+        "length": 600,
+        "width": 450,
+        "price": 62400
+      },
+      {
+        "length": 600,
+        "width": 500,
+        "price": 66000
+      },
+      {
+        "length": 600,
+        "width": 600,
+        "price": 68400
+      },
+      {
+        "length": 1000,
+        "width": 400,
+        "price": 78000
+      },
+      {
+        "length": 1000,
+        "width": 450,
+        "price": 80400
+      },
+      {
+        "length": 1000,
+        "width": 500,
+        "price": 84000
+      },
+      {
+        "length": 1000,
+        "width": 600,
+        "price": 86400
+      },
+      {
+        "length": 1150,
+        "width": 400,
+        "price": 80400
+      },
+      {
+        "length": 1150,
+        "width": 450,
+        "price": 82800
+      },
+      {
+        "length": 1150,
+        "width": 500,
+        "price": 86400
+      },
+      {
+        "length": 1150,
+        "width": 600,
+        "price": 88800
+      },
+      {
+        "length": 1200,
+        "width": 400,
+        "price": 82200
+      },
+      {
+        "length": 1200,
+        "width": 450,
+        "price": 84000
+      },
+      {
+        "length": 1200,
+        "width": 500,
+        "price": 88800
+      },
+      {
+        "length": 1200,
+        "width": 600,
+        "price": 92400
+      },
+      {
+        "length": 1300,
+        "width": 400,
+        "price": 84000
+      },
+      {
+        "length": 1300,
+        "width": 450,
+        "price": 87600
+      },
+      {
+        "length": 1300,
+        "width": 500,
+        "price": 92400
+      },
+      {
+        "length": 1300,
+        "width": 600,
+        "price": 96000
+      },
+      {
+        "length": 1400,
+        "width": 400,
+        "price": 87600
+      },
+      {
+        "length": 1400,
+        "width": 450,
+        "price": 88800
+      },
+      {
+        "length": 1400,
+        "width": 500,
+        "price": 96000
+      },
+      {
+        "length": 1400,
+        "width": 600,
+        "price": 98400
+      },
+      {
+        "length": 1500,
+        "width": 400,
+        "price": 93600
+      },
+      {
+        "length": 1500,
+        "width": 450,
+        "price": 96000
+      },
+      {
+        "length": 1500,
+        "width": 500,
+        "price": 98400
+      },
+      {
+        "length": 1500,
+        "width": 600,
+        "price": 100800
+      },
+      {
+        "length": 1800,
+        "width": 400,
+        "price": 104000
+      },
+      {
+        "length": 1800,
+        "width": 450,
+        "price": 106000
+      },
+      {
+        "length": 1800,
+        "width": 500,
+        "price": 108000
+      },
+      {
+        "length": 1800,
+        "width": 600,
+        "price": 110000
+      }
     ]
   },
   {
     "id": "11",
-    "name": "Сушилка для посуды 800",
+    "slug": "sushilka-ocinkovka",
+    "name": "Сушилка, 4 полки, ножки оцинкованные",
     "category": "Сушилки",
-    "description": "Сушилка для посуды из нержавеющей стали с решётчатыми полками для тарелок и подносом для стока воды.",
+    "description": "Полки AISI 430 с прорезями для стока воды; ножки оцинкованные; разборная; длина до 1500 мм.",
     "price": 55000,
     "unit": "шт",
     "inStock": true,
+    "widthLabel": "Глубина",
     "images": [
-      "https://placehold.co/800x600/F1F4F8/152B45/png?text=Dish+dryer+800",
-      "https://placehold.co/800x600/F1F4F8/152B45/png?text=Dryer+shelves"
+      "https://img.nova-steel.kz/products/sushilka.jpg?v=2",
+      "https://img.nova-steel.kz/products/sushilka-2.jpg?v=2",
+      "https://img.nova-steel.kz/products/sushilka-3.jpg?v=2"
+    ],
+    "specs": [
+      {
+        "title": "Полки",
+        "value": "4 шт., AISI 430, 0,8 мм, с прорезями"
+      },
+      {
+        "title": "Ножки",
+        "value": "Оцинкованный уголок, 1,2 мм"
+      },
+      {
+        "title": "Исполнение",
+        "value": "Разборное"
+      },
+      {
+        "title": "Производство",
+        "value": "Казахстан"
+      }
+    ],
+    "sizes": [
+      {
+        "length": 600,
+        "width": 400,
+        "price": 55000
+      },
+      {
+        "length": 600,
+        "width": 450,
+        "price": 57400
+      },
+      {
+        "length": 600,
+        "width": 500,
+        "price": 61000
+      },
+      {
+        "length": 600,
+        "width": 600,
+        "price": 63400
+      },
+      {
+        "length": 1000,
+        "width": 400,
+        "price": 67000
+      },
+      {
+        "length": 1000,
+        "width": 450,
+        "price": 69400
+      },
+      {
+        "length": 1000,
+        "width": 500,
+        "price": 73000
+      },
+      {
+        "length": 1000,
+        "width": 600,
+        "price": 75400
+      },
+      {
+        "length": 1150,
+        "width": 400,
+        "price": 69400
+      },
+      {
+        "length": 1150,
+        "width": 450,
+        "price": 71800
+      },
+      {
+        "length": 1150,
+        "width": 500,
+        "price": 75400
+      },
+      {
+        "length": 1150,
+        "width": 600,
+        "price": 77800
+      },
+      {
+        "length": 1200,
+        "width": 400,
+        "price": 71800
+      },
+      {
+        "length": 1200,
+        "width": 450,
+        "price": 73000
+      },
+      {
+        "length": 1200,
+        "width": 500,
+        "price": 76600
+      },
+      {
+        "length": 1200,
+        "width": 600,
+        "price": 79000
+      },
+      {
+        "length": 1300,
+        "width": 400,
+        "price": 73000
+      },
+      {
+        "length": 1300,
+        "width": 450,
+        "price": 75400
+      },
+      {
+        "length": 1300,
+        "width": 500,
+        "price": 79000
+      },
+      {
+        "length": 1300,
+        "width": 600,
+        "price": 85000
+      },
+      {
+        "length": 1400,
+        "width": 400,
+        "price": 75400
+      },
+      {
+        "length": 1400,
+        "width": 450,
+        "price": 79000
+      },
+      {
+        "length": 1400,
+        "width": 500,
+        "price": 85000
+      },
+      {
+        "length": 1400,
+        "width": 600,
+        "price": 91000
+      },
+      {
+        "length": 1500,
+        "width": 400,
+        "price": 76600
+      },
+      {
+        "length": 1500,
+        "width": 450,
+        "price": 81400
+      },
+      {
+        "length": 1500,
+        "width": 500,
+        "price": 87400
+      },
+      {
+        "length": 1500,
+        "width": 600,
+        "price": 93400
+      }
     ]
   },
   {
     "id": "12",
-    "name": "Сушилка для посуды 1000",
+    "slug": "sushilka-aisi-430",
+    "name": "Сушилка, 4 полки, ножки AISI 430",
     "category": "Сушилки",
-    "description": "Сушилка для посуды из нержавеющей стали с решётчатыми полками для тарелок и подносом для стока воды.",
-    "price": 62000,
+    "description": "Полки AISI 430 с прорезями; ножки AISI 430, 1,5 мм; разборная.",
+    "price": 61000,
     "unit": "шт",
     "inStock": true,
+    "widthLabel": "Глубина",
     "images": [
-      "https://placehold.co/800x600/F1F4F8/152B45/png?text=Dish+dryer+1000",
-      "https://placehold.co/800x600/F1F4F8/152B45/png?text=Dryer+tray"
+      "https://img.nova-steel.kz/products/sushilka.jpg?v=2",
+      "https://img.nova-steel.kz/products/sushilka-2.jpg?v=2",
+      "https://img.nova-steel.kz/products/sushilka-3.jpg?v=2"
+    ],
+    "specs": [
+      {
+        "title": "Полки",
+        "value": "4 шт., AISI 430, 0,8 мм, с прорезями"
+      },
+      {
+        "title": "Ножки",
+        "value": "М-образный уголок AISI 430, 1,5 мм"
+      },
+      {
+        "title": "Исполнение",
+        "value": "Разборное"
+      },
+      {
+        "title": "Производство",
+        "value": "Казахстан"
+      }
+    ],
+    "sizes": [
+      {
+        "length": 600,
+        "width": 400,
+        "price": 61000
+      },
+      {
+        "length": 600,
+        "width": 450,
+        "price": 63400
+      },
+      {
+        "length": 600,
+        "width": 500,
+        "price": 67000
+      },
+      {
+        "length": 600,
+        "width": 600,
+        "price": 69400
+      },
+      {
+        "length": 1000,
+        "width": 400,
+        "price": 79000
+      },
+      {
+        "length": 1000,
+        "width": 450,
+        "price": 81400
+      },
+      {
+        "length": 1000,
+        "width": 500,
+        "price": 85000
+      },
+      {
+        "length": 1000,
+        "width": 600,
+        "price": 87400
+      },
+      {
+        "length": 1150,
+        "width": 400,
+        "price": 81400
+      },
+      {
+        "length": 1150,
+        "width": 450,
+        "price": 83800
+      },
+      {
+        "length": 1150,
+        "width": 500,
+        "price": 87400
+      },
+      {
+        "length": 1150,
+        "width": 600,
+        "price": 89800
+      },
+      {
+        "length": 1200,
+        "width": 400,
+        "price": 83200
+      },
+      {
+        "length": 1200,
+        "width": 450,
+        "price": 85000
+      },
+      {
+        "length": 1200,
+        "width": 500,
+        "price": 89800
+      },
+      {
+        "length": 1200,
+        "width": 600,
+        "price": 93400
+      },
+      {
+        "length": 1300,
+        "width": 400,
+        "price": 85000
+      },
+      {
+        "length": 1300,
+        "width": 450,
+        "price": 87400
+      },
+      {
+        "length": 1300,
+        "width": 500,
+        "price": 93400
+      },
+      {
+        "length": 1300,
+        "width": 600,
+        "price": 97000
+      },
+      {
+        "length": 1400,
+        "width": 400,
+        "price": 87400
+      },
+      {
+        "length": 1400,
+        "width": 450,
+        "price": 89800
+      },
+      {
+        "length": 1400,
+        "width": 500,
+        "price": 97000
+      },
+      {
+        "length": 1400,
+        "width": 600,
+        "price": 99400
+      },
+      {
+        "length": 1500,
+        "width": 400,
+        "price": 94600
+      },
+      {
+        "length": 1500,
+        "width": 450,
+        "price": 97000
+      },
+      {
+        "length": 1500,
+        "width": 500,
+        "price": 99400
+      },
+      {
+        "length": 1500,
+        "width": 600,
+        "price": 101800
+      },
+      {
+        "length": 1800,
+        "width": 400,
+        "price": 99000
+      },
+      {
+        "length": 1800,
+        "width": 450,
+        "price": 101000
+      },
+      {
+        "length": 1800,
+        "width": 500,
+        "price": 103000
+      },
+      {
+        "length": 1800,
+        "width": 600,
+        "price": 106800
+      }
     ]
   },
   {
     "id": "13",
-    "name": "Стеллаж-сушилка 1200",
+    "slug": "sushilka-svarnaya",
+    "name": "Сушилка сварная, 4 полки, профиль 40×40",
     "category": "Сушилки",
-    "description": "Сушилка для посуды из нержавеющей стали с решётчатыми полками для тарелок и подносом для стока воды.",
-    "price": 71000,
+    "description": "Полки AISI 430 с прорезями; ножки — профиль 40×40; сварная.",
+    "price": 67000,
     "unit": "шт",
     "inStock": true,
+    "widthLabel": "Глубина",
     "images": [
-      "https://placehold.co/800x600/F1F4F8/152B45/png?text=Dryer+rack+1200",
-      "https://placehold.co/800x600/F1F4F8/152B45/png?text=Dryer+rack+detail",
-      "https://placehold.co/800x600/F1F4F8/152B45/png?text=Dryer+in+kitchen"
+      "https://img.nova-steel.kz/products/sushilka.jpg?v=2",
+      "https://img.nova-steel.kz/products/sushilka-2.jpg?v=2",
+      "https://img.nova-steel.kz/products/sushilka-3.jpg?v=2"
+    ],
+    "specs": [
+      {
+        "title": "Полки",
+        "value": "4 шт., AISI 430, 0,8 мм, с прорезями"
+      },
+      {
+        "title": "Ножки",
+        "value": "Профиль 40×40, AISI 430, 1 мм"
+      },
+      {
+        "title": "Исполнение",
+        "value": "Сварное"
+      },
+      {
+        "title": "Производство",
+        "value": "Казахстан"
+      }
+    ],
+    "sizes": [
+      {
+        "length": 600,
+        "width": 400,
+        "price": 67000
+      },
+      {
+        "length": 600,
+        "width": 450,
+        "price": 69400
+      },
+      {
+        "length": 600,
+        "width": 500,
+        "price": 73000
+      },
+      {
+        "length": 600,
+        "width": 600,
+        "price": 75400
+      },
+      {
+        "length": 1000,
+        "width": 400,
+        "price": 85000
+      },
+      {
+        "length": 1000,
+        "width": 450,
+        "price": 87400
+      },
+      {
+        "length": 1000,
+        "width": 500,
+        "price": 91000
+      },
+      {
+        "length": 1000,
+        "width": 600,
+        "price": 93400
+      },
+      {
+        "length": 1150,
+        "width": 400,
+        "price": 87400
+      },
+      {
+        "length": 1150,
+        "width": 450,
+        "price": 89800
+      },
+      {
+        "length": 1150,
+        "width": 500,
+        "price": 93400
+      },
+      {
+        "length": 1150,
+        "width": 600,
+        "price": 95800
+      },
+      {
+        "length": 1200,
+        "width": 400,
+        "price": 89200
+      },
+      {
+        "length": 1200,
+        "width": 450,
+        "price": 91000
+      },
+      {
+        "length": 1200,
+        "width": 500,
+        "price": 95800
+      },
+      {
+        "length": 1200,
+        "width": 600,
+        "price": 99400
+      },
+      {
+        "length": 1300,
+        "width": 400,
+        "price": 91000
+      },
+      {
+        "length": 1300,
+        "width": 450,
+        "price": 94600
+      },
+      {
+        "length": 1300,
+        "width": 500,
+        "price": 99400
+      },
+      {
+        "length": 1300,
+        "width": 600,
+        "price": 103000
+      },
+      {
+        "length": 1400,
+        "width": 400,
+        "price": 94600
+      },
+      {
+        "length": 1400,
+        "width": 450,
+        "price": 95800
+      },
+      {
+        "length": 1400,
+        "width": 500,
+        "price": 103000
+      },
+      {
+        "length": 1400,
+        "width": 600,
+        "price": 105400
+      },
+      {
+        "length": 1500,
+        "width": 400,
+        "price": 100600
+      },
+      {
+        "length": 1500,
+        "width": 450,
+        "price": 103000
+      },
+      {
+        "length": 1500,
+        "width": 500,
+        "price": 105400
+      },
+      {
+        "length": 1500,
+        "width": 600,
+        "price": 107800
+      },
+      {
+        "length": 1800,
+        "width": 400,
+        "price": 111000
+      },
+      {
+        "length": 1800,
+        "width": 450,
+        "price": 113000
+      },
+      {
+        "length": 1800,
+        "width": 500,
+        "price": 115000
+      },
+      {
+        "length": 1800,
+        "width": 600,
+        "price": 117000
+      }
     ]
   }
 ]

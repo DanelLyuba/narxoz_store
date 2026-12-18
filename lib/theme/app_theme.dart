@@ -98,6 +98,10 @@ class AppTheme {
         ),
       ),
       dividerTheme: DividerThemeData(color: scheme.outlineVariant, space: 1),
+      chipTheme: ChipThemeData(
+        shape: const RoundedRectangleBorder(borderRadius: radius),
+        side: BorderSide(color: scheme.outlineVariant),
+      ),
       snackBarTheme: const SnackBarThemeData(
         behavior: SnackBarBehavior.floating,
         backgroundColor: AppColors.navy,

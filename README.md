@@ -5,7 +5,7 @@
 Финальный проект по мобильной разработке на Flutter.
 
 ## Стек
-Flutter · flutter_bloc · dio · go_router · shared_preferences · flutter_secure_storage
+Flutter · flutter_bloc · dio · go_router · url_launcher · shared_preferences · flutter_secure_storage
 
 ## Структура проекта
 ```
