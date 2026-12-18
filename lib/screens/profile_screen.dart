@@ -84,6 +84,16 @@ class ProfileScreen extends StatelessWidget {
             onTap: () => openWhatsApp(context),
           ),
           const Divider(),
+          Padding(
+            padding: const EdgeInsets.fromLTRB(16, 16, 16, 4),
+            child: Image.asset(
+              Theme.of(context).brightness == Brightness.dark
+                  ? 'assets/images/logo_full_white.png'
+                  : 'assets/images/logo_full.png',
+              height: 96,
+              semanticLabel: 'Логотип NovaSteel',
+            ),
+          ),
           const ListTile(
             leading: Icon(Icons.info_outline),
             title: Text('NovaSteel'),

@@ -11,8 +11,11 @@ import '../screens/profile_screen.dart';
 ///
 /// Экран товара вложен в '/', поэтому даже при открытии по прямой ссылке
 /// под ним в стеке будет каталог и кнопка «Назад» работает.
+///
+/// Deep link: narxoz://store/product/5 → экран товара с id = 5.
 final appRouter = GoRouter(
   initialLocation: '/',
+  redirect: (context, state) => normalizeDeepLink(state.uri.path),
   routes: [
     GoRoute(
       path: '/',
@@ -40,3 +43,12 @@ final appRouter = GoRouter(
   ],
   errorBuilder: (context, state) => const NotFoundScreen(),
 );
+
+/// Android передаёт в Flutter только путь ссылки: '/product/5'.
+/// Но если хост попал в путь ('/store/product/5'), убираем префикс '/store'.
+/// Возвращает null, если адрес менять не нужно.
+String? normalizeDeepLink(String path) {
+  if (path == '/store') return '/';
+  if (path.startsWith('/store/')) return path.substring('/store'.length);
+  return null;
+}

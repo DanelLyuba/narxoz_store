@@ -59,7 +59,13 @@ class ContactsSection extends StatelessWidget {
             icon: Icons.location_on_outlined,
             text: ContactService.address,
           ),
-          const SizedBox(height: 16),
+          const SizedBox(height: 20),
+          Image.asset(
+            'assets/images/logo_full_white.png',
+            height: 56,
+            semanticLabel: 'Логотип NovaSteel',
+          ),
+          const SizedBox(height: 12),
           const Text(
             '© 2026 ${ContactService.company}',
             style: TextStyle(color: Colors.white54, fontSize: 12),

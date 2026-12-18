@@ -1,8 +1,7 @@
 import 'package:flutter/material.dart';
 
-import '../theme/app_theme.dart';
-
-/// Логотип «NS NOVASTEEL / ALMATY» как на сайте.
+/// Логотип NovaSteel в шапке: монограмма «NS» + надпись, как на сайте.
+/// В тёмной теме используется белая версия монограммы.
 class BrandLogo extends StatelessWidget {
   const BrandLogo({super.key});
 
@@ -14,20 +13,12 @@ class BrandLogo extends StatelessWidget {
     return Row(
       mainAxisSize: MainAxisSize.min,
       children: [
-        Container(
-          width: 36,
-          height: 36,
-          alignment: Alignment.center,
-          color: isDark ? Colors.white : AppColors.navy,
-          child: Text(
-            'NS',
-            style: TextStyle(
-              color: isDark ? AppColors.navy : Colors.white,
-              fontWeight: FontWeight.w800,
-              fontSize: 15,
-              letterSpacing: -0.5,
-            ),
-          ),
+        Image.asset(
+          isDark
+              ? 'assets/images/logo_mark_white.png'
+              : 'assets/images/logo_mark.png',
+          height: 34,
+          semanticLabel: 'NovaSteel',
         ),
         const SizedBox(width: 10),
         Flexible(
