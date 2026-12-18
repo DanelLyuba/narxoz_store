@@ -2,6 +2,7 @@ import 'dart:math';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:go_router/go_router.dart';
 
 import '../blocs/products/products_cubit.dart';
 import '../widgets/brand_logo.dart';
@@ -134,6 +135,7 @@ class _HomeScreenState extends State<HomeScreen> {
               final product = products[index];
               return ProductCard(
                 product: product,
+                onTap: () => context.push('/product/${product.id}'),
               );
             },
           ),

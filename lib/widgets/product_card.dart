@@ -26,14 +26,18 @@ class ProductCard extends StatelessWidget {
           children: [
             // Expanded: картинка занимает всё оставшееся место,
             // поэтому текст никогда не вылезает за карточку.
+            // Hero: картинка «перелетает» на экран товара.
             Expanded(
               child: ColoredBox(
                 color: Colors.white,
                 child: Padding(
                   padding: const EdgeInsets.all(12),
-                  child: ProductImage(
-                    url: product.thumbnail,
-                    fit: BoxFit.contain,
+                  child: Hero(
+                    tag: 'product-image-${product.id}',
+                    child: ProductImage(
+                      url: product.thumbnail,
+                      fit: BoxFit.contain,
+                    ),
                   ),
                 ),
               ),

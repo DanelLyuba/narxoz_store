@@ -6,7 +6,7 @@ import 'package:narxoz_store/widgets/brand_logo.dart';
 import 'helpers/fakes.dart';
 
 void main() {
-  testWidgets('Главная как на сайте и каталог товаров', (tester) async {
+  testWidgets('Главная как на сайте, карточка открывает товар', (tester) async {
     await tester.pumpWidget(
       NarxozStoreApp(
         apiService: FakeApiService(),
@@ -32,5 +32,14 @@ void main() {
           .first,
     );
     expect(product, findsOneWidget);
+
+    // Нажатие на карточку открывает экран товара с выбором размера.
+    await tester.tap(product);
+    await tester.pump();
+    await tester.pump(const Duration(seconds: 1));
+
+    expect(find.text('Размер'), findsOneWidget);
+    expect(find.text('Характеристики'), findsOneWidget);
+    expect(find.text('Цена за размер 600 × 600 мм, чаша 250 мм'), findsOneWidget);
   });
 }

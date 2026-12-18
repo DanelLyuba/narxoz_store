@@ -1,0 +1,27 @@
+import 'package:go_router/go_router.dart';
+
+import '../screens/home_screen.dart';
+import '../screens/not_found_screen.dart';
+import '../screens/product_details_screen.dart';
+
+/// Все маршруты приложения в одном месте.
+///
+/// Экран товара вложен в '/', поэтому даже при открытии по прямой ссылке
+/// под ним в стеке будет каталог и кнопка «Назад» работает.
+final appRouter = GoRouter(
+  initialLocation: '/',
+  routes: [
+    GoRoute(
+      path: '/',
+      builder: (context, state) => const HomeScreen(),
+      routes: [
+        GoRoute(
+          path: 'product/:id',
+          builder: (context, state) =>
+              ProductDetailsScreen(productId: state.pathParameters['id']!),
+        ),
+      ],
+    ),
+  ],
+  errorBuilder: (context, state) => const NotFoundScreen(),
+);
