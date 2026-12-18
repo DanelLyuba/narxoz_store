@@ -7,7 +7,7 @@
 		<key>CFBundleDevelopmentRegion</key>
 		<string>$(DEVELOPMENT_LANGUAGE)</string>
 		<key>CFBundleDisplayName</key>
-		<string>Narxoz Store</string>
+		<string>NovaSteel</string>
 		<key>CFBundleExecutable</key>
 		<string>$(EXECUTABLE_NAME)</string>
 		<key>CFBundleIdentifier</key>
@@ -68,5 +68,19 @@
 		</array>
 		<key>UIStatusBarHidden</key>
 		<false/>
+		<!-- Deep link: narxoz://store/product/<id> -->
+		<key>FlutterDeepLinkingEnabled</key>
+		<true/>
+		<key>CFBundleURLTypes</key>
+		<array>
+			<dict>
+				<key>CFBundleURLName</key>
+				<string>kz.narxoz.narxozStore</string>
+				<key>CFBundleURLSchemes</key>
+				<array>
+					<string>narxoz</string>
+				</array>
+			</dict>
+		</array>
 	</dict>
 </plist>

@@ -63,7 +63,7 @@ api/products.json      # Данные каталога для MockAPI
 | Тема до `runApp()` | `lib/main.dart`, `lib/blocs/theme/theme_cubit.dart` |
 | Корзина на диске | `lib/services/storage_service.dart`, `lib/blocs/cart/cart_cubit.dart` (`onChange`) |
 | Secure storage | `lib/services/secure_storage_service.dart` |
-| Deep link | `lib/router/app_router.dart`, `android/app/src/main/AndroidManifest.xml` |
+| Deep link | `lib/router/app_router.dart`, `android/app/src/main/AndroidManifest.xml`, `ios/Runner/Info.plist` |
 | Debounce | `lib/utils/debouncer.dart` |
 | Выбор размера и цена | `lib/widgets/size_selector.dart`, `lib/models/product_size.dart` |
 | WhatsApp / звонок | `lib/services/contact_service.dart`, `lib/screens/cart_screen.dart` |
@@ -88,6 +88,11 @@ flutter test
 **Deep link** (приложение установлено на эмуляторе):
 ```bash
 adb shell am start -a android.intent.action.VIEW -d "narxoz://store/product/3" kz.narxoz.narxoz_store
+```
+
+iOS Simulator:
+```bash
+xcrun simctl openurl booted "narxoz://store/product/3"
 ```
 
 **Тест «убить приложение и открыть снова»:** добавьте товары в корзину и включите тёмную тему,
