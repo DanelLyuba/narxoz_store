@@ -1,0 +1,175 @@
+[
+  {
+    "id": "1",
+    "name": "Мойка односекционная 500×500",
+    "category": "Мойки",
+    "description": "Мойка из нержавеющей стали AISI 430 на каркасе из профильной трубы. Регулируемые ножки, слив и сифон в комплекте.",
+    "price": 44000,
+    "unit": "шт",
+    "inStock": true,
+    "images": [
+      "https://placehold.co/800x600/F1F4F8/152B45/png?text=Sink+500x500",
+      "https://placehold.co/800x600/F1F4F8/152B45/png?text=Sink+side+view"
+    ]
+  },
+  {
+    "id": "2",
+    "name": "Мойка двухсекционная 1000×500",
+    "category": "Мойки",
+    "description": "Мойка из нержавеющей стали AISI 430 на каркасе из профильной трубы. Регулируемые ножки, слив и сифон в комплекте.",
+    "price": 68000,
+    "unit": "шт",
+    "inStock": true,
+    "images": [
+      "https://placehold.co/800x600/F1F4F8/152B45/png?text=Double+sink+1000",
+      "https://placehold.co/800x600/F1F4F8/152B45/png?text=Double+sink+top"
+    ]
+  },
+  {
+    "id": "3",
+    "name": "Мойка с рабочей поверхностью 1200×600",
+    "category": "Мойки",
+    "description": "Мойка из нержавеющей стали AISI 430 на каркасе из профильной трубы. Регулируемые ножки, слив и сифон в комплекте.",
+    "price": 79000,
+    "unit": "шт",
+    "inStock": true,
+    "images": [
+      "https://placehold.co/800x600/F1F4F8/152B45/png?text=Sink+with+table+1200",
+      "https://placehold.co/800x600/F1F4F8/152B45/png?text=Sink+detail",
+      "https://placehold.co/800x600/F1F4F8/152B45/png?text=Sink+installed"
+    ]
+  },
+  {
+    "id": "4",
+    "name": "Стол разделочный 600×600",
+    "category": "Столы",
+    "description": "Производственный стол из нержавеющей стали AISI 430 с нижней полкой. Пристенный борт уберём, если не нужен, — цена та же.",
+    "price": 27600,
+    "unit": "шт",
+    "inStock": true,
+    "images": [
+      "https://placehold.co/800x600/F1F4F8/152B45/png?text=Table+600x600",
+      "https://placehold.co/800x600/F1F4F8/152B45/png?text=Table+shelf"
+    ]
+  },
+  {
+    "id": "5",
+    "name": "Стол с полкой 1000×600",
+    "category": "Столы",
+    "description": "Производственный стол из нержавеющей стали AISI 430 с нижней полкой. Пристенный борт уберём, если не нужен, — цена та же.",
+    "price": 36500,
+    "unit": "шт",
+    "inStock": true,
+    "images": [
+      "https://placehold.co/800x600/F1F4F8/152B45/png?text=Table+1000x600",
+      "https://placehold.co/800x600/F1F4F8/152B45/png?text=Table+side+view"
+    ]
+  },
+  {
+    "id": "6",
+    "name": "Стол с бортом 1200×700",
+    "category": "Столы",
+    "description": "Производственный стол из нержавеющей стали AISI 430 с нижней полкой. Пристенный борт уберём, если не нужен, — цена та же.",
+    "price": 42800,
+    "unit": "шт",
+    "inStock": true,
+    "images": [
+      "https://placehold.co/800x600/F1F4F8/152B45/png?text=Table+1200x700",
+      "https://placehold.co/800x600/F1F4F8/152B45/png?text=Table+backsplash",
+      "https://placehold.co/800x600/F1F4F8/152B45/png?text=Table+in+kitchen"
+    ]
+  },
+  {
+    "id": "7",
+    "name": "Стол с бортом 1500×700",
+    "category": "Столы",
+    "description": "Производственный стол из нержавеющей стали AISI 430 с нижней полкой. Пристенный борт уберём, если не нужен, — цена та же.",
+    "price": 51900,
+    "unit": "шт",
+    "inStock": false,
+    "images": [
+      "https://placehold.co/800x600/F1F4F8/152B45/png?text=Table+1500x700",
+      "https://placehold.co/800x600/F1F4F8/152B45/png?text=Table+top+view"
+    ]
+  },
+  {
+    "id": "8",
+    "name": "Стеллаж 4 полки 800×400×1800",
+    "category": "Стеллажи",
+    "description": "Сборный стеллаж из нержавеющей стали со сплошными полками. Нагрузка на полку до 100 кг.",
+    "price": 48000,
+    "unit": "шт",
+    "inStock": true,
+    "images": [
+      "https://placehold.co/800x600/F1F4F8/152B45/png?text=Rack+800x400",
+      "https://placehold.co/800x600/F1F4F8/152B45/png?text=Rack+shelves"
+    ]
+  },
+  {
+    "id": "9",
+    "name": "Стеллаж 4 полки 1000×500×1800",
+    "category": "Стеллажи",
+    "description": "Сборный стеллаж из нержавеющей стали со сплошными полками. Нагрузка на полку до 100 кг.",
+    "price": 56500,
+    "unit": "шт",
+    "inStock": true,
+    "images": [
+      "https://placehold.co/800x600/F1F4F8/152B45/png?text=Rack+1000x500",
+      "https://placehold.co/800x600/F1F4F8/152B45/png?text=Rack+side+view"
+    ]
+  },
+  {
+    "id": "10",
+    "name": "Стеллаж 4 полки 1200×500×1800",
+    "category": "Стеллажи",
+    "description": "Сборный стеллаж из нержавеющей стали со сплошными полками. Нагрузка на полку до 100 кг.",
+    "price": 63000,
+    "unit": "шт",
+    "inStock": true,
+    "images": [
+      "https://placehold.co/800x600/F1F4F8/152B45/png?text=Rack+1200x500",
+      "https://placehold.co/800x600/F1F4F8/152B45/png?text=Rack+in+storage",
+      "https://placehold.co/800x600/F1F4F8/152B45/png?text=Rack+detail"
+    ]
+  },
+  {
+    "id": "11",
+    "name": "Сушилка для посуды 800",
+    "category": "Сушилки",
+    "description": "Сушилка для посуды из нержавеющей стали с решётчатыми полками для тарелок и подносом для стока воды.",
+    "price": 55000,
+    "unit": "шт",
+    "inStock": true,
+    "images": [
+      "https://placehold.co/800x600/F1F4F8/152B45/png?text=Dish+dryer+800",
+      "https://placehold.co/800x600/F1F4F8/152B45/png?text=Dryer+shelves"
+    ]
+  },
+  {
+    "id": "12",
+    "name": "Сушилка для посуды 1000",
+    "category": "Сушилки",
+    "description": "Сушилка для посуды из нержавеющей стали с решётчатыми полками для тарелок и подносом для стока воды.",
+    "price": 62000,
+    "unit": "шт",
+    "inStock": true,
+    "images": [
+      "https://placehold.co/800x600/F1F4F8/152B45/png?text=Dish+dryer+1000",
+      "https://placehold.co/800x600/F1F4F8/152B45/png?text=Dryer+tray"
+    ]
+  },
+  {
+    "id": "13",
+    "name": "Стеллаж-сушилка 1200",
+    "category": "Сушилки",
+    "description": "Сушилка для посуды из нержавеющей стали с решётчатыми полками для тарелок и подносом для стока воды.",
+    "price": 71000,
+    "unit": "шт",
+    "inStock": true,
+    "images": [
+      "https://placehold.co/800x600/F1F4F8/152B45/png?text=Dryer+rack+1200",
+      "https://placehold.co/800x600/F1F4F8/152B45/png?text=Dryer+rack+detail",
+      "https://placehold.co/800x600/F1F4F8/152B45/png?text=Dryer+in+kitchen"
+    ]
+  }
+]
