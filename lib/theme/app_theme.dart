@@ -120,9 +120,12 @@ class AppTheme {
         shape: const RoundedRectangleBorder(borderRadius: radius),
         side: BorderSide(color: scheme.outlineVariant),
       ),
+      // Тёмно-синий фон и белый текст — читается и в светлой, и в тёмной теме.
       snackBarTheme: const SnackBarThemeData(
         behavior: SnackBarBehavior.floating,
         backgroundColor: AppColors.navy,
+        contentTextStyle: TextStyle(color: Colors.white, fontSize: 14),
+        actionTextColor: Colors.white,
         shape: RoundedRectangleBorder(borderRadius: radius),
       ),
       dialogTheme: const DialogThemeData(

@@ -15,13 +15,16 @@ final class ProductsLoading extends ProductsState {
 
 /// Данные получены — показываем каталог.
 final class ProductsLoaded extends ProductsState {
-  const ProductsLoaded({required this.products, this.category});
+  const ProductsLoaded({required this.products, this.category, this.query = ''});
 
   /// Весь каталог с сервера.
   final List<Product> products;
 
   /// Выбранная категория (null — все товары).
   final String? category;
+
+  /// Текст из строки поиска.
+  final String query;
 
   /// Категории для блока «Что мы делаем»: количество моделей и цена «от».
   List<CategorySummary> get categories {
@@ -47,16 +50,29 @@ final class ProductsLoaded extends ProductsState {
     return result.values.toList();
   }
 
-  /// Товары выбранной категории (или все).
-  List<Product> get visibleProducts => category == null
-      ? products
-      : products.where((product) => product.category == category).toList();
+  /// Товары с учётом выбранной категории и поиска.
+  /// Ищем по названию, категории и латинскому slug (moyka, stol…),
+  /// а ещё понимаем запрос в неправильной раскладке («vjqrf» = «мойка»).
+  List<Product> get visibleProducts {
+    final variants = searchVariants(query);
+    return products.where((product) {
+      final inCategory = category == null || product.category == category;
+      final text = '${product.name} ${product.category} ${product.slug}'
+          .toLowerCase();
+      final matches =
+          variants.isEmpty || variants.any((q) => text.contains(q));
+      return inCategory && matches;
+    }).toList();
+  }
 
   ProductsLoaded withCategory(String? category) =>
-      ProductsLoaded(products: products, category: category);
+      ProductsLoaded(products: products, category: category, query: query);
+
+  ProductsLoaded withQuery(String query) =>
+      ProductsLoaded(products: products, category: category, query: query);
 
   @override
-  List<Object?> get props => [products, category];
+  List<Object?> get props => [products, category, query];
 }
 
 /// Ошибка — показываем сообщение и кнопку «Повторить».

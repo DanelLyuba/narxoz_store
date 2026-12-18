@@ -4,6 +4,7 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import '../../models/category_summary.dart';
 import '../../models/product.dart';
 import '../../services/api_service.dart';
+import '../../utils/search_utils.dart';
 
 part 'products_state.dart';
 
@@ -13,17 +14,22 @@ class ProductsCubit extends Cubit<ProductsState> {
 
   final ApiService _api;
 
-  Future<void> loadProducts() async {
+  /// [silent] = true для pull-to-refresh: каталог остаётся на экране,
+  /// вместо большого спиннера крутится индикатор сверху.
+  Future<void> loadProducts({bool silent = false}) async {
     final previous = state;
-    emit(const ProductsLoading());
+    if (!silent || previous is! ProductsLoaded) emit(const ProductsLoading());
     try {
       final products = await _api.fetchProducts();
       if (isClosed) return;
-      // Выбранную категорию сохраняем и после повторной загрузки.
-      emit(ProductsLoaded(
-        products: products,
-        category: previous is ProductsLoaded ? previous.category : null,
-      ));
+      // Выбранную категорию и поиск сохраняем и после обновления.
+      emit(previous is ProductsLoaded
+          ? ProductsLoaded(
+              products: products,
+              category: previous.category,
+              query: previous.query,
+            )
+          : ProductsLoaded(products: products));
     } on ApiException catch (e) {
       if (isClosed) return;
       emit(ProductsError(e.message));
@@ -37,5 +43,11 @@ class ProductsCubit extends Cubit<ProductsState> {
   void selectCategory(String? category) {
     final current = state;
     if (current is ProductsLoaded) emit(current.withCategory(category));
+  }
+
+  /// Фильтрация на клиенте. Вызывается через debounce из строки поиска.
+  void search(String query) {
+    final current = state;
+    if (current is ProductsLoaded) emit(current.withQuery(query));
   }
 }

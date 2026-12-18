@@ -5,6 +5,7 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
 
 import '../blocs/products/products_cubit.dart';
+import '../utils/debouncer.dart';
 import '../widgets/brand_logo.dart';
 import '../widgets/cart_badge.dart';
 import '../widgets/catalog_filter.dart';
@@ -31,10 +32,14 @@ class _HomeScreenState extends State<HomeScreen> {
 
   /// Метка заголовка «Каталог», чтобы к нему прокручивать.
   final _catalogKey = GlobalKey();
+  final _searchController = TextEditingController();
+  final _debouncer = Debouncer();
 
   @override
   void dispose() {
     _scrollController.dispose();
+    _searchController.dispose();
+    _debouncer.dispose();
     super.dispose();
   }
 
@@ -66,6 +71,20 @@ class _HomeScreenState extends State<HomeScreen> {
     _scrollToCatalog();
   }
 
+  /// Фильтр срабатывает через 400 мс после последнего нажатия клавиши,
+  /// а не на каждую букву.
+  void _onSearchChanged(String value) {
+    _debouncer.run(() {
+      if (!mounted) return;
+      context.read<ProductsCubit>().search(value);
+    });
+  }
+
+  void _clearSearch() {
+    _searchController.clear();
+    context.read<ProductsCubit>().search('');
+  }
+
   @override
   Widget build(BuildContext context) {
     // watch в build: экран перестраивается при каждом новом состоянии.
@@ -83,26 +102,57 @@ class _HomeScreenState extends State<HomeScreen> {
           ),
         ],
       ),
-      body: switch (state) {
-        ProductsLoading() => const Center(child: CircularProgressIndicator()),
-        ProductsError(:final message) => ErrorView(
-            message: message,
-            // read в обработчике нажатия: просто вызываем метод, без подписки.
-            onRetry: () => context.read<ProductsCubit>().loadProducts(),
+      body: Column(
+        children: [
+          Padding(
+            padding: const EdgeInsets.fromLTRB(16, 12, 16, 4),
+            child: TextField(
+              controller: _searchController,
+              onChanged: _onSearchChanged,
+              textInputAction: TextInputAction.search,
+              decoration: InputDecoration(
+                hintText: 'Поиск: мойка, стол, стеллаж…',
+                prefixIcon: const Icon(Icons.search),
+                // Крестик виден, только когда в поле есть текст.
+                suffixIcon: ValueListenableBuilder<TextEditingValue>(
+                  valueListenable: _searchController,
+                  builder: (context, value, child) => value.text.isEmpty
+                      ? const SizedBox.shrink()
+                      : IconButton(
+                          tooltip: 'Очистить',
+                          onPressed: _clearSearch,
+                          icon: const Icon(Icons.close),
+                        ),
+                ),
+                isDense: true,
+              ),
+            ),
           ),
-        ProductsLoaded loaded => _buildCatalog(loaded),
-      },
+          Expanded(
+            child: switch (state) {
+              ProductsLoading() => const Center(child: CircularProgressIndicator()),
+              ProductsError(:final message) => ErrorView(
+                  message: message,
+                  // read в обработчике нажатия: просто вызываем метод, без подписки.
+                  onRetry: () => context.read<ProductsCubit>().loadProducts(),
+                ),
+              ProductsLoaded loaded => _buildCatalog(loaded),
+            },
+          ),
+        ],
+      ),
     );
   }
 
   Widget _buildCatalog(ProductsLoaded state) {
     final products = state.visibleProducts;
+    final isSearching = state.query.trim().isNotEmpty;
 
     final slivers = <Widget>[
-      SliverToBoxAdapter(
+      if (!isSearching) SliverToBoxAdapter(
         child: HeroSection(onOpenCatalog: _scrollToCatalog),
       ),
-      SliverToBoxAdapter(
+      if (!isSearching) SliverToBoxAdapter(
         child: CategorySection(
           categories: state.categories,
           onSelect: _openCategory,
@@ -119,11 +169,13 @@ class _HomeScreenState extends State<HomeScreen> {
         ),
       ),
       if (products.isEmpty)
-        const SliverToBoxAdapter(
+        SliverToBoxAdapter(
           child: Padding(
-            padding: EdgeInsets.all(32),
+            padding: const EdgeInsets.all(32),
             child: Text(
-              'В этой категории пока нет товаров',
+              isSearching
+                    ? 'Ничего не найдено по запросу «${state.query}»'
+                    : 'В этой категории пока нет товаров',
               textAlign: TextAlign.center,
             ),
           ),
@@ -149,11 +201,22 @@ class _HomeScreenState extends State<HomeScreen> {
             },
           ),
         ),
-      const SliverToBoxAdapter(child: WhySection()),
-      const SliverToBoxAdapter(child: HowToOrderSection()),
+      if (!isSearching) const SliverToBoxAdapter(child: WhySection()),
+      if (!isSearching) const SliverToBoxAdapter(child: HowToOrderSection()),
       const SliverToBoxAdapter(child: ContactsSection()),
     ];
 
-    return CustomScrollView(controller: _scrollController, slivers: slivers);
+    final scrollView = CustomScrollView(
+      controller: _scrollController,
+      // AlwaysScrollable — чтобы «потянуть вниз» работало всегда.
+      physics: const AlwaysScrollableScrollPhysics(),
+      slivers: slivers,
+    );
+
+    // Pull-to-refresh: потяните каталог вниз, чтобы обновить данные.
+    return RefreshIndicator(
+      onRefresh: () => context.read<ProductsCubit>().loadProducts(silent: true),
+      child: scrollView,
+    );
   }
 }

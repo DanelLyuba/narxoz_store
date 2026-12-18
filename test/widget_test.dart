@@ -40,7 +40,9 @@ void main() {
     );
     expect(product, findsOneWidget);
 
-    // Нажатие на карточку открывает экран товара с выбором размера.
+    // Докручиваем карточку целиком в видимую область и нажимаем.
+    await tester.ensureVisible(product);
+    await tester.pump(const Duration(milliseconds: 300));
     await tester.tap(product);
     await tester.pump();
     await tester.pump(const Duration(seconds: 1));
