@@ -146,10 +146,12 @@ class _CheckoutBar extends StatelessWidget {
               ),
             ),
             const SizedBox(width: 12),
+            // Короткая подпись — кнопка помещается даже на узком экране
+            // с крупным шрифтом; иконка чата показывает, что это WhatsApp.
             FilledButton.icon(
               onPressed: onCheckout,
               icon: const Icon(Icons.chat_bubble_outline),
-              label: const Text('Заказать в WhatsApp'),
+              label: const Text('Заказать'),
             ),
           ],
         ),
