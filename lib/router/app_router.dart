@@ -1,5 +1,6 @@
 import 'package:go_router/go_router.dart';
 
+import '../screens/cart_screen.dart';
 import '../screens/home_screen.dart';
 import '../screens/not_found_screen.dart';
 import '../screens/product_details_screen.dart';
@@ -19,6 +20,10 @@ final appRouter = GoRouter(
           path: 'product/:id',
           builder: (context, state) =>
               ProductDetailsScreen(productId: state.pathParameters['id']!),
+        ),
+        GoRoute(
+          path: 'cart',
+          builder: (context, state) => const CartScreen(),
         ),
       ],
     ),

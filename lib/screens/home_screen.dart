@@ -6,6 +6,7 @@ import 'package:go_router/go_router.dart';
 
 import '../blocs/products/products_cubit.dart';
 import '../widgets/brand_logo.dart';
+import '../widgets/cart_badge.dart';
 import '../widgets/catalog_filter.dart';
 import '../widgets/category_section.dart';
 import '../widgets/contacts_section.dart';
@@ -73,6 +74,7 @@ class _HomeScreenState extends State<HomeScreen> {
     return Scaffold(
       appBar: AppBar(
         title: const BrandLogo(),
+        actions: const [CartBadge()],
       ),
       body: switch (state) {
         ProductsLoading() => const Center(child: CircularProgressIndicator()),

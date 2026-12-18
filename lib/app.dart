@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
+import 'blocs/cart/cart_cubit.dart';
 import 'blocs/products/products_cubit.dart';
 import 'router/app_router.dart';
 import 'services/api_service.dart';
@@ -16,8 +17,14 @@ class NarxozStoreApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return RepositoryProvider.value(
       value: apiService,
-      child: BlocProvider(
-        create: (context) => ProductsCubit(apiService)..loadProducts(),
+      // Глобальный store: cubit'ы доступны на всех экранах.
+      child: MultiBlocProvider(
+        providers: [
+          BlocProvider(
+            create: (context) => ProductsCubit(apiService)..loadProducts(),
+          ),
+          BlocProvider(create: (context) => CartCubit()),
+        ],
         child: MaterialApp.router(
           title: 'NovaSteel',
           debugShowCheckedModeBanner: false,

@@ -1,11 +1,14 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
+import '../blocs/cart/cart_cubit.dart';
 import '../blocs/products/products_cubit.dart';
+import '../models/cart_item.dart';
 import '../models/product.dart';
 import '../models/product_size.dart';
 import '../services/api_service.dart';
 import '../utils/formatters.dart';
+import '../widgets/cart_badge.dart';
 import '../widgets/contact_actions.dart';
 import '../widgets/error_view.dart';
 import '../widgets/image_carousel.dart';
@@ -68,7 +71,7 @@ class _ProductDetailsScreenState extends State<ProductDetailsScreen> {
 
     final error = _error;
     return Scaffold(
-      appBar: AppBar(),
+      appBar: AppBar(actions: const [CartBadge()]),
       body: error == null
           ? const Center(child: CircularProgressIndicator())
           : ErrorView(message: error, onRetry: _retry),
@@ -106,6 +109,7 @@ class _ProductDetailsViewState extends State<_ProductDetailsView> {
     return Scaffold(
       appBar: AppBar(
         title: Text(product.name, overflow: TextOverflow.ellipsis),
+        actions: const [CartBadge()],
       ),
       body: SingleChildScrollView(
         padding: const EdgeInsets.only(bottom: 24),
@@ -278,7 +282,7 @@ class _ServiceInfo extends StatelessWidget {
   }
 }
 
-/// Нижняя панель: цена выбранного размера и заказ в WhatsApp.
+/// Нижняя панель: цена выбранного размера, WhatsApp и «В корзину».
 class _BottomBar extends StatelessWidget {
   const _BottomBar({required this.product, required this.size});
 
@@ -289,6 +293,11 @@ class _BottomBar extends StatelessWidget {
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
     final price = size?.price ?? product.price;
+    // watch: число «В корзине» обновится сразу после нажатия кнопки.
+    final inCart = context
+        .watch<CartCubit>()
+        .state
+        .quantityOf(CartItemKey.of(product, size));
 
     return SafeArea(
       child: Padding(
@@ -296,20 +305,50 @@ class _BottomBar extends StatelessWidget {
         child: Row(
           children: [
             Expanded(
-              child: Text(
-                formatPrice(price),
-                maxLines: 1,
-                overflow: TextOverflow.ellipsis,
-                style: theme.textTheme.titleLarge?.copyWith(
-                  fontWeight: FontWeight.w800,
-                ),
+              child: Column(
+                mainAxisSize: MainAxisSize.min,
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    formatPrice(price),
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                    style: theme.textTheme.titleLarge?.copyWith(
+                      fontWeight: FontWeight.w800,
+                    ),
+                  ),
+                  if (inCart > 0)
+                    Text(
+                      'В корзине: $inCart',
+                      style: theme.textTheme.labelMedium?.copyWith(
+                        color: theme.colorScheme.primary,
+                      ),
+                    ),
+                ],
               ),
             ),
-            const SizedBox(width: 12),
-            FilledButton.icon(
+            const SizedBox(width: 8),
+            IconButton.outlined(
+              tooltip: 'Заказать в WhatsApp',
               onPressed: () => openWhatsApp(context, _orderMessage(product, size)),
               icon: const Icon(Icons.chat_bubble_outline),
-              label: const Text('Заказать'),
+            ),
+            const SizedBox(width: 8),
+            FilledButton.icon(
+              onPressed: () {
+                // read в обработчике нажатия.
+                context.read<CartCubit>().addProduct(product, size: size);
+                ScaffoldMessenger.of(context)
+                  ..hideCurrentSnackBar()
+                  ..showSnackBar(
+                    const SnackBar(
+                      content: Text('Добавлено в корзину'),
+                      duration: Duration(seconds: 2),
+                    ),
+                  );
+              },
+              icon: const Icon(Icons.add_shopping_cart),
+              label: const Text('В корзину'),
             ),
           ],
         ),
