@@ -2,6 +2,7 @@ import 'package:go_router/go_router.dart';
 
 import '../screens/cart_screen.dart';
 import '../screens/home_screen.dart';
+import '../screens/login_screen.dart';
 import '../screens/not_found_screen.dart';
 import '../screens/product_details_screen.dart';
 import '../screens/profile_screen.dart';
@@ -29,6 +30,10 @@ final appRouter = GoRouter(
         GoRoute(
           path: 'profile',
           builder: (context, state) => const ProfileScreen(),
+        ),
+        GoRoute(
+          path: 'login',
+          builder: (context, state) => const LoginScreen(),
         ),
       ],
     ),

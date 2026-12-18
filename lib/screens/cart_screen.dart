@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
 
+import '../blocs/auth/auth_cubit.dart';
 import '../blocs/cart/cart_cubit.dart';
 import '../models/cart_item.dart';
 import '../utils/formatters.dart';
@@ -53,7 +54,14 @@ class CartScreen extends StatelessWidget {
   /// Заказ отправляется менеджеру в WhatsApp — как на сайте.
   void _checkout(BuildContext context) {
     final items = context.read<CartCubit>().state.items;
-    openWhatsApp(context, buildOrderMessage(items));
+    // Если клиент вошёл — подписываем заявку его именем.
+    final auth = context.read<AuthCubit>().state;
+    final customer = auth is AuthLoggedIn
+        ? (auth.session.displayName.isEmpty
+            ? auth.session.username
+            : auth.session.displayName)
+        : null;
+    openWhatsApp(context, buildOrderMessage(items, customer: customer));
   }
 
   @override

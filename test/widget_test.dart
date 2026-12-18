@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:narxoz_store/app.dart';
+import 'package:narxoz_store/services/auth_service.dart';
 import 'package:narxoz_store/services/storage_service.dart';
 import 'package:narxoz_store/widgets/brand_logo.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -15,7 +16,9 @@ void main() {
     await tester.pumpWidget(
       NarxozStoreApp(
         apiService: FakeApiService(),
+        authService: AuthService(),
         storage: StorageService(prefs),
+        secureStorage: FakeSecureStorageService(),
         initialThemeMode: ThemeMode.light,
       ),
     );
