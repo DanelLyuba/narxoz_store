@@ -74,7 +74,14 @@ class _HomeScreenState extends State<HomeScreen> {
     return Scaffold(
       appBar: AppBar(
         title: const BrandLogo(),
-        actions: const [CartBadge()],
+        actions: [
+          const CartBadge(),
+          IconButton(
+            tooltip: 'Профиль',
+            onPressed: () => context.push('/profile'),
+            icon: const Icon(Icons.person_outline),
+          ),
+        ],
       ),
       body: switch (state) {
         ProductsLoading() => const Center(child: CircularProgressIndicator()),

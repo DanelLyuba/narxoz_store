@@ -12,7 +12,7 @@ class AppColors {
   static const error = Color(0xFFC62828);
 }
 
-/// Тема приложения в стиле сайта NovaSteel.
+/// Светлая и тёмная темы в стиле сайта NovaSteel.
 class AppTheme {
   AppTheme._();
 
@@ -29,6 +29,24 @@ class AppTheme {
       error: AppColors.error,
     ),
     AppColors.background,
+  );
+
+  static final dark = _build(
+    ColorScheme.fromSeed(
+      seedColor: AppColors.navy,
+      brightness: Brightness.dark,
+    ).copyWith(
+      primary: const Color(0xFFA9C2DE),
+      onPrimary: AppColors.navy,
+      secondaryContainer: const Color(0xFF1E3550),
+      onSecondaryContainer: const Color(0xFFDCE6F1),
+      surface: const Color(0xFF12202F),
+      onSurface: const Color(0xFFE9EEF4),
+      onSurfaceVariant: const Color(0xFFA3AFBD),
+      outlineVariant: const Color(0xFF2A3B4F),
+      error: const Color(0xFFEF9A9A),
+    ),
+    const Color(0xFF0B1622),
   );
 
   /// Общие настройки: прямые углы, тонкие рамки, без теней.

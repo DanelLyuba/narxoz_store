@@ -1,5 +1,6 @@
 import 'dart:convert';
 
+import 'package:flutter/material.dart' show ThemeMode;
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../models/cart_item.dart';
@@ -12,6 +13,22 @@ class StorageService {
   final SharedPreferences _prefs;
 
   static const _cartKey = 'cart_items';
+  static const _themeKey = 'theme_mode';
+
+  // ---------- Тема ----------
+
+  ThemeMode loadThemeMode() {
+    final saved = _prefs.getString(_themeKey);
+    return ThemeMode.values.firstWhere(
+      (mode) => mode.name == saved,
+      orElse: () => ThemeMode.light,
+    );
+  }
+
+  Future<void> saveThemeMode(ThemeMode mode) =>
+      _prefs.setString(_themeKey, mode.name);
+
+  // ---------- Корзина ----------
 
   List<CartItem> loadCart() {
     final raw = _prefs.getString(_cartKey);

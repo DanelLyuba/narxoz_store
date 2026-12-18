@@ -1,4 +1,4 @@
-import 'package:flutter/widgets.dart';
+import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:narxoz_store/app.dart';
 import 'package:narxoz_store/services/storage_service.dart';
@@ -16,6 +16,7 @@ void main() {
       NarxozStoreApp(
         apiService: FakeApiService(),
         storage: StorageService(prefs),
+        initialThemeMode: ThemeMode.light,
       ),
     );
     // pump вместо pumpAndSettle: картинки из сети в тестах не грузятся.

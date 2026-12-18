@@ -4,6 +4,7 @@ import '../screens/cart_screen.dart';
 import '../screens/home_screen.dart';
 import '../screens/not_found_screen.dart';
 import '../screens/product_details_screen.dart';
+import '../screens/profile_screen.dart';
 
 /// Все маршруты приложения в одном месте.
 ///
@@ -24,6 +25,10 @@ final appRouter = GoRouter(
         GoRoute(
           path: 'cart',
           builder: (context, state) => const CartScreen(),
+        ),
+        GoRoute(
+          path: 'profile',
+          builder: (context, state) => const ProfileScreen(),
         ),
       ],
     ),

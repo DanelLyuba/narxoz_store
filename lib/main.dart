@@ -11,11 +11,16 @@ Future<void> main() async {
 
   // Открываем хранилище ДО запуска UI — данные готовы с первого кадра.
   final prefs = await SharedPreferences.getInstance();
+  final storage = StorageService(prefs);
+
+  // Тему читаем заранее: приложение сразу открывается в сохранённой теме.
+  final initialThemeMode = storage.loadThemeMode();
 
   runApp(
     NarxozStoreApp(
       apiService: ApiService(),
-      storage: StorageService(prefs),
+      storage: storage,
+      initialThemeMode: initialThemeMode,
     ),
   );
 }
