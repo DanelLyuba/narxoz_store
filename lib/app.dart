@@ -5,13 +5,19 @@ import 'blocs/cart/cart_cubit.dart';
 import 'blocs/products/products_cubit.dart';
 import 'router/app_router.dart';
 import 'services/api_service.dart';
+import 'services/storage_service.dart';
 import 'theme/app_theme.dart';
 
 /// Корневой виджет: здесь создаётся глобальное состояние.
 class NarxozStoreApp extends StatelessWidget {
-  const NarxozStoreApp({super.key, required this.apiService});
+  const NarxozStoreApp({
+    super.key,
+    required this.apiService,
+    required this.storage,
+  });
 
   final ApiService apiService;
+  final StorageService storage;
 
   @override
   Widget build(BuildContext context) {
@@ -23,7 +29,7 @@ class NarxozStoreApp extends StatelessWidget {
           BlocProvider(
             create: (context) => ProductsCubit(apiService)..loadProducts(),
           ),
-          BlocProvider(create: (context) => CartCubit()),
+          BlocProvider(create: (context) => CartCubit(storage)),
         ],
         child: MaterialApp.router(
           title: 'NovaSteel',

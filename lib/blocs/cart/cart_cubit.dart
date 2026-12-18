@@ -4,12 +4,26 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import '../../models/cart_item.dart';
 import '../../models/product.dart';
 import '../../models/product_size.dart';
+import '../../services/storage_service.dart';
 
 part 'cart_state.dart';
 
 /// Глобальная корзина. Любой экран, который делает watch, обновится сам.
 class CartCubit extends Cubit<CartState> {
-  CartCubit() : super(const CartState());
+  /// При создании сразу читаем сохранённую корзину с диска.
+  CartCubit(StorageService storage)
+      : _storage = storage,
+        super(CartState(items: storage.loadCart()));
+
+  final StorageService _storage;
+
+  /// Вызывается при КАЖДОМ изменении состояния — тут и сохраняем на диск.
+  /// Поэтому корзина переживает полное закрытие приложения.
+  @override
+  void onChange(Change<CartState> change) {
+    super.onChange(change);
+    _storage.saveCart(change.nextState.items);
+  }
 
   void addProduct(Product product, {ProductSize? size, int quantity = 1}) {
     final key = CartItemKey.of(product, size);

@@ -34,6 +34,21 @@ class CartItem extends Equatable {
         quantity: quantity ?? this.quantity,
       );
 
+  factory CartItem.fromJson(Map<String, dynamic> json) {
+    final size = json['size'];
+    return CartItem(
+      product: Product.fromJson(json['product'] as Map<String, dynamic>),
+      size: size is Map<String, dynamic> ? ProductSize.fromJson(size) : null,
+      quantity: (json['quantity'] as num? ?? 1).toInt(),
+    );
+  }
+
+  Map<String, dynamic> toJson() => {
+        'product': product.toJson(),
+        if (size != null) 'size': size!.toJson(),
+        'quantity': quantity,
+      };
+
   @override
   List<Object?> get props => [key, quantity];
 }

@@ -1,15 +1,21 @@
 import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:narxoz_store/app.dart';
+import 'package:narxoz_store/services/storage_service.dart';
 import 'package:narxoz_store/widgets/brand_logo.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 
 import 'helpers/fakes.dart';
 
 void main() {
   testWidgets('Главная как на сайте, карточка открывает товар', (tester) async {
+    SharedPreferences.setMockInitialValues({});
+    final prefs = await SharedPreferences.getInstance();
+
     await tester.pumpWidget(
       NarxozStoreApp(
         apiService: FakeApiService(),
+        storage: StorageService(prefs),
       ),
     );
     // pump вместо pumpAndSettle: картинки из сети в тестах не грузятся.
