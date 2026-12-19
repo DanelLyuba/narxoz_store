@@ -10,7 +10,7 @@ class HeroSection extends StatelessWidget {
 
   final VoidCallback onOpenCatalog;
 
-  static const imageUrl = 'https://nova-steel.kz/industrial-kitchen.png';
+  static const imageUrl = 'https://nova-steel.kz/industrial-kitchen.jpg';
 
   @override
   Widget build(BuildContext context) {
